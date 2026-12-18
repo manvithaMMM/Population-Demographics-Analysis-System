@@ -1,0 +1,2001 @@
+Age,Gender,Income,Education,Employment,Region
+25,Female,4746.36,Secondary,Employed,Telangana
+45,Female,37308.8,Graduate,Employed,Punjab
+18,Male,9958.26,Secondary,Employed,Maharashtra
+31,Female,23301.36,Graduate,Unemployed,Kerala
+40,Female,25707.99,Graduate,Employed,Tamil Nadu
+34,Other,20060.24,Graduate,Unemployed,West Bengal
+47,Female,4281.1,Graduate,Student,Punjab
+48,Male,27195.72,Graduate,Homemaker,Tamil Nadu
+24,Female,415.66,Graduate,Employed,Andhra Pradesh
+52,Female,7832.34,Graduate,Unemployed,West Bengal
+34,Female,23860.53,Higher Secondary,Employed,Karnataka
+37,Male,29285.63,Graduate,Retired,Uttar Pradesh
+18,Female,9924.71,Graduate,Employed,Tamil Nadu
+48,Other,12775.26,Primary,Unemployed,Kerala
+60,Male,51545.41,No Formal Education,Employed,Maharashtra
+21,Female,0.0,No Formal Education,Employed,Maharashtra
+59,Male,44220.64,Secondary,Employed,Tamil Nadu
+18,Female,0.0,Secondary,Homemaker,Maharashtra
+51,Female,31689.74,No Formal Education,Employed,Uttar Pradesh
+53,Male,30720.94,Primary,Self-Employed,Delhi
+58,Female,56023.62,Higher Secondary,Employed,Rajasthan
+18,Female,3164.38,Secondary,Retired,Rajasthan
+18,Male,21513.73,Graduate,Employed,Kerala
+24,Female,11551.87,Graduate,Self-Employed,Maharashtra
+37,Female,14207.78,Higher Secondary,Unemployed,West Bengal
+83,Female,60910.72,Higher Secondary,Retired,Karnataka
+51,Female,0.0,Secondary,Homemaker,Delhi
+43,Male,15227.42,Primary,Employed,Andhra Pradesh
+44,Male,0.0,Secondary,Unemployed,Kerala
+35,Male,12981.47,Higher Secondary,Employed,Tamil Nadu
+30,Other,0.0,Graduate,Employed,Kerala
+27,Female,0.0,Secondary,Homemaker,Maharashtra
+40,Female,30148.05,Higher Secondary,Employed,Rajasthan
+48,Male,23630.59,Secondary,Employed,Karnataka
+30,Female,25987.92,Primary,Employed,Odisha
+50,Female,43769.77,Postgraduate,Employed,Uttar Pradesh
+29,Female,12666.15,No Formal Education,Employed,Kerala
+33,Female,19643.79,Secondary,Employed,Delhi
+50,Male,21069.77,No Formal Education,Employed,Tamil Nadu
+18,Female,0.0,Secondary,Employed,Uttar Pradesh
+18,Female,16966.08,Higher Secondary,Employed,Rajasthan
+26,Female,0.0,Primary,Self-Employed,Andhra Pradesh
+20,Female,17168.61,Graduate,Employed,West Bengal
+35,Male,8804.62,Primary,Employed,Maharashtra
+52,Female,44918.19,Higher Secondary,Employed,Karnataka
+49,Female,29909.04,Primary,Employed,West Bengal
+60,Female,21031.9,Secondary,Unemployed,Odisha
+50,Male,52236.36,Graduate,Employed,Maharashtra
+19,Female,0.0,Secondary,Student,Tamil Nadu
+19,Female,19589.7,Secondary,Employed,Tamil Nadu
+34,Male,16813.05,Secondary,Employed,Karnataka
+37,Male,33561.93,Postgraduate,Employed,Kerala
+30,Female,649.13,Higher Secondary,Employed,Maharashtra
+30,Other,9707.39,Graduate,Student,Uttar Pradesh
+23,Male,14829.19,Higher Secondary,Self-Employed,Punjab
+27,Female,15021.93,Graduate,Self-Employed,Gujarat
+38,Male,5243.12,Secondary,Student,Andhra Pradesh
+51,Male,32595.3,Secondary,Employed,Gujarat
+81,Male,24736.38,Higher Secondary,Student,Tamil Nadu
+18,Female,21201.12,Higher Secondary,Self-Employed,Gujarat
+32,Female,14065.89,Higher Secondary,Employed,West Bengal
+43,Male,26681.49,Graduate,Self-Employed,Kerala
+18,Male,6316.58,Graduate,Employed,Uttar Pradesh
+18,Female,12477.39,Higher Secondary,Employed,Rajasthan
+21,Female,0.0,Primary,Unemployed,Kerala
+43,Male,0.0,No Formal Education,Student,Telangana
+35,Female,16303.14,Higher Secondary,Employed,Uttar Pradesh
+51,Male,0.0,Primary,Student,Karnataka
+18,Male,11239.23,Primary,Student,Rajasthan
+29,Female,20695.11,Graduate,Employed,Gujarat
+18,Male,4842.03,Primary,Unemployed,Gujarat
+29,Male,15544.06,Postgraduate,Employed,Delhi
+39,Male,37614.31,Postgraduate,Employed,Tamil Nadu
+60,Female,67315.56,Higher Secondary,Employed,Rajasthan
+22,Female,0.0,Higher Secondary,Unemployed,Tamil Nadu
+18,Male,0.0,Secondary,Employed,Punjab
+26,Male,5097.53,Secondary,Employed,Uttar Pradesh
+27,Male,6706.09,Secondary,Employed,Assam
+49,Female,29914.96,Postgraduate,Self-Employed,Gujarat
+19,Female,7629.71,Graduate,Self-Employed,Rajasthan
+23,Female,10276.26,Graduate,Student,Assam
+64,Female,55842.57,Postgraduate,Employed,Delhi
+41,Male,22033.78,Graduate,Employed,Maharashtra
+36,Male,8213.19,Secondary,Retired,Uttar Pradesh
+44,Female,27218.63,Secondary,Employed,Gujarat
+20,Male,19177.38,Primary,Employed,Tamil Nadu
+20,Female,11012.58,Secondary,Employed,Tamil Nadu
+34,Female,34705.59,Secondary,Employed,Assam
+32,Female,15249.57,Higher Secondary,Self-Employed,Uttar Pradesh
+20,Female,8204.05,Graduate,Employed,Gujarat
+33,Female,11043.92,Graduate,Student,Andhra Pradesh
+40,Female,21616.24,Higher Secondary,Employed,West Bengal
+61,Male,51847.84,Graduate,Self-Employed,Kerala
+51,Female,7478.61,Graduate,Homemaker,Kerala
+37,Female,24037.76,Secondary,Self-Employed,Tamil Nadu
+47,Male,10748.48,Secondary,Student,Delhi
+23,Female,0.0,Graduate,Self-Employed,Uttar Pradesh
+31,Male,3149.84,Secondary,Unemployed,Maharashtra
+52,Male,44308.16,Secondary,Self-Employed,Gujarat
+65,Male,11338.53,Graduate,Student,Kerala
+39,Female,32940.39,Secondary,Self-Employed,Kerala
+31,Female,4405.88,Graduate,Student,Maharashtra
+18,Male,0.0,Graduate,Homemaker,West Bengal
+37,Female,6405.75,No Formal Education,Employed,Telangana
+48,Female,27685.36,Primary,Self-Employed,Assam
+37,Female,9212.53,No Formal Education,Unemployed,Tamil Nadu
+37,Male,8103.1,Graduate,Student,Maharashtra
+30,Male,0.0,Graduate,Unemployed,Maharashtra
+39,Female,14300.26,Higher Secondary,Homemaker,Tamil Nadu
+46,Male,33868.13,Postgraduate,Employed,Gujarat
+39,Male,29561.02,Higher Secondary,Retired,West Bengal
+31,Female,0.0,Graduate,Self-Employed,Tamil Nadu
+28,Male,960.18,Graduate,Self-Employed,West Bengal
+39,Male,35891.1,Secondary,Employed,Telangana
+28,Female,2716.87,Graduate,Retired,Tamil Nadu
+32,Male,19142.85,Secondary,Student,Rajasthan
+35,Male,19335.53,Higher Secondary,Retired,Tamil Nadu
+36,Female,19890.31,Higher Secondary,Employed,Odisha
+42,Male,0.0,Primary,Student,Tamil Nadu
+28,Male,35542.17,Secondary,Employed,Rajasthan
+18,Male,27055.57,Secondary,Self-Employed,Karnataka
+38,Female,37525.19,Primary,Employed,Tamil Nadu
+45,Female,31829.05,Higher Secondary,Employed,Kerala
+18,Female,0.0,Graduate,Homemaker,Telangana
+65,Male,43910.41,Higher Secondary,Employed,Tamil Nadu
+19,Male,0.0,Higher Secondary,Unemployed,Uttar Pradesh
+49,Male,30622.91,Secondary,Employed,Karnataka
+38,Male,10767.55,Higher Secondary,Homemaker,Maharashtra
+18,Male,6472.17,Primary,Student,Rajasthan
+42,Male,29598.36,Secondary,Self-Employed,Tamil Nadu
+34,Male,17424.7,Graduate,Employed,Telangana
+20,Female,1442.93,Higher Secondary,Employed,Andhra Pradesh
+18,Male,0.0,Graduate,Employed,Karnataka
+54,Female,41140.79,Higher Secondary,Self-Employed,Tamil Nadu
+35,Female,20077.82,Graduate,Employed,Andhra Pradesh
+41,Male,28319.22,Secondary,Employed,Gujarat
+39,Female,0.0,No Formal Education,Unemployed,Rajasthan
+37,Male,32728.35,Graduate,Self-Employed,Gujarat
+42,Female,37303.69,Graduate,Employed,Delhi
+60,Male,44215.4,Graduate,Self-Employed,Maharashtra
+37,Male,10549.28,Graduate,Retired,Delhi
+38,Female,0.0,No Formal Education,Homemaker,Kerala
+27,Male,0.0,Graduate,Unemployed,Uttar Pradesh
+46,Female,32434.34,Primary,Employed,Andhra Pradesh
+27,Male,0.0,Primary,Self-Employed,Karnataka
+68,Male,91828.31,Postgraduate,Employed,Telangana
+41,Male,38836.2,Graduate,Employed,Delhi
+25,Female,0.0,Higher Secondary,Student,Delhi
+51,Male,0.0,No Formal Education,Homemaker,Gujarat
+56,Female,0.0,Primary,Unemployed,Punjab
+37,Male,23293.62,Graduate,Self-Employed,Gujarat
+36,Female,19864.5,Secondary,Employed,Rajasthan
+18,Female,4772.69,Graduate,Student,Tamil Nadu
+43,Female,19839.81,Primary,Employed,Punjab
+30,Female,0.0,Higher Secondary,Unemployed,Andhra Pradesh
+18,Male,0.0,Higher Secondary,Employed,Uttar Pradesh
+26,Female,7978.22,Secondary,Homemaker,Maharashtra
+61,Female,11317.25,Graduate,Student,Andhra Pradesh
+33,Male,12219.12,Higher Secondary,Retired,Tamil Nadu
+44,Female,10286.55,No Formal Education,Student,Karnataka
+35,Male,10011.85,Higher Secondary,Unemployed,West Bengal
+58,Other,36893.6,Secondary,Employed,Odisha
+54,Male,60253.81,Graduate,Employed,Karnataka
+30,Female,3361.6,Primary,Employed,Karnataka
+36,Female,37581.87,Primary,Employed,Maharashtra
+20,Female,12297.13,Graduate,Employed,Punjab
+35,Female,15459.68,Secondary,Employed,Karnataka
+59,Male,59423.81,Secondary,Employed,Gujarat
+21,Male,19158.72,Secondary,Employed,Karnataka
+31,Female,4546.91,Primary,Student,Andhra Pradesh
+18,Female,232.4,Graduate,Homemaker,Andhra Pradesh
+31,Other,7707.5,Secondary,Employed,Telangana
+27,Female,20920.77,Postgraduate,Homemaker,Maharashtra
+52,Female,21859.64,No Formal Education,Homemaker,Uttar Pradesh
+25,Female,17723.24,Secondary,Employed,Andhra Pradesh
+42,Female,8554.29,Graduate,Student,Tamil Nadu
+50,Male,39677.21,Higher Secondary,Self-Employed,Gujarat
+31,Female,14409.68,Primary,Self-Employed,Karnataka
+43,Female,11054.1,Secondary,Unemployed,Delhi
+45,Female,19254.0,Graduate,Student,Karnataka
+39,Other,38453.44,Higher Secondary,Employed,Kerala
+18,Male,161.37,Graduate,Employed,West Bengal
+33,Male,29217.88,Graduate,Employed,Kerala
+52,Male,5128.05,Higher Secondary,Student,Andhra Pradesh
+48,Female,64674.73,Graduate,Employed,Telangana
+18,Female,0.0,Graduate,Student,Kerala
+24,Female,8923.17,Higher Secondary,Homemaker,Delhi
+18,Male,6688.33,Higher Secondary,Employed,Karnataka
+28,Male,9793.94,Secondary,Employed,Tamil Nadu
+46,Female,45582.66,Higher Secondary,Employed,Rajasthan
+52,Female,45455.2,Graduate,Employed,Kerala
+57,Female,42948.76,Primary,Employed,Kerala
+18,Male,3181.75,Postgraduate,Employed,Maharashtra
+71,Female,67587.39,Secondary,Employed,West Bengal
+36,Male,12495.28,Higher Secondary,Self-Employed,West Bengal
+58,Female,6784.67,Higher Secondary,Unemployed,Kerala
+25,Female,0.0,Postgraduate,Self-Employed,Rajasthan
+32,Female,0.0,Graduate,Unemployed,Andhra Pradesh
+34,Female,9823.9,Secondary,Student,Kerala
+24,Male,0.0,Primary,Employed,Assam
+51,Female,16063.85,Higher Secondary,Student,Tamil Nadu
+30,Male,8667.75,Secondary,Retired,Tamil Nadu
+31,Male,24488.63,Graduate,Self-Employed,Assam
+29,Male,14689.45,Primary,Self-Employed,Rajasthan
+37,Female,14515.69,Secondary,Self-Employed,Andhra Pradesh
+35,Male,0.0,Secondary,Student,Punjab
+18,Male,0.0,Secondary,Student,Maharashtra
+40,Male,2404.74,Secondary,Homemaker,Tamil Nadu
+55,Male,9634.7,Secondary,Student,Maharashtra
+41,Male,41210.55,Secondary,Employed,Andhra Pradesh
+25,Female,12919.89,Higher Secondary,Employed,West Bengal
+63,Female,0.0,Primary,Homemaker,Telangana
+34,Female,16921.09,Primary,Self-Employed,Kerala
+42,Male,12301.96,Graduate,Student,Tamil Nadu
+74,Female,38357.18,Graduate,Student,Andhra Pradesh
+46,Female,37881.56,Graduate,Retired,Maharashtra
+51,Male,3468.54,Primary,Unemployed,Uttar Pradesh
+58,Male,52191.53,Higher Secondary,Employed,Telangana
+32,Male,18195.11,Primary,Employed,Tamil Nadu
+20,Male,0.0,Higher Secondary,Student,Tamil Nadu
+35,Female,36015.97,Postgraduate,Self-Employed,Gujarat
+24,Male,0.0,Secondary,Self-Employed,Uttar Pradesh
+48,Female,22368.45,Graduate,Unemployed,Rajasthan
+20,Male,1275.28,Postgraduate,Employed,Maharashtra
+58,Male,58354.78,Graduate,Employed,Telangana
+35,Male,0.0,Graduate,Unemployed,Maharashtra
+53,Female,0.0,Higher Secondary,Student,Andhra Pradesh
+22,Male,17100.21,Secondary,Employed,Maharashtra
+49,Female,36264.58,Higher Secondary,Employed,Andhra Pradesh
+38,Male,46322.52,Postgraduate,Self-Employed,Andhra Pradesh
+47,Male,0.0,Primary,Unemployed,Maharashtra
+24,Male,0.0,Higher Secondary,Self-Employed,Tamil Nadu
+47,Female,23957.08,No Formal Education,Employed,Uttar Pradesh
+43,Male,22942.56,Secondary,Self-Employed,Karnataka
+37,Female,1908.58,No Formal Education,Homemaker,Kerala
+30,Other,0.0,Higher Secondary,Unemployed,Delhi
+48,Male,26252.34,Higher Secondary,Employed,Rajasthan
+35,Male,20039.41,Graduate,Employed,Maharashtra
+50,Female,45428.05,Graduate,Self-Employed,Delhi
+23,Male,5653.13,No Formal Education,Student,Gujarat
+32,Female,1596.07,Higher Secondary,Employed,Telangana
+40,Female,0.0,Secondary,Unemployed,Odisha
+28,Female,17385.54,Secondary,Employed,Gujarat
+37,Female,20526.98,Primary,Self-Employed,Karnataka
+42,Female,27093.53,Graduate,Retired,Tamil Nadu
+26,Male,0.0,Secondary,Employed,Karnataka
+61,Male,26953.9,Higher Secondary,Retired,Karnataka
+37,Female,10454.51,Graduate,Unemployed,Tamil Nadu
+22,Male,20103.12,Higher Secondary,Self-Employed,Uttar Pradesh
+46,Male,20257.14,Secondary,Employed,Rajasthan
+73,Female,56294.94,Higher Secondary,Self-Employed,West Bengal
+35,Female,18155.66,Graduate,Employed,Punjab
+41,Male,28622.14,Graduate,Self-Employed,Maharashtra
+18,Female,7157.43,Graduate,Employed,Andhra Pradesh
+33,Female,6132.4,Secondary,Unemployed,Uttar Pradesh
+44,Male,23361.09,Secondary,Self-Employed,Maharashtra
+18,Male,960.12,Secondary,Employed,Karnataka
+24,Female,6122.57,Postgraduate,Employed,Assam
+35,Male,0.0,Graduate,Student,Rajasthan
+55,Male,70277.23,Postgraduate,Employed,Delhi
+19,Male,0.0,Higher Secondary,Employed,Tamil Nadu
+18,Female,10666.31,Higher Secondary,Employed,Kerala
+60,Female,63231.51,Higher Secondary,Employed,Andhra Pradesh
+27,Male,6683.28,Postgraduate,Employed,Odisha
+54,Female,51296.4,Graduate,Employed,Delhi
+53,Female,13779.82,Primary,Homemaker,Delhi
+18,Male,17774.07,Secondary,Homemaker,Karnataka
+57,Female,71601.11,Postgraduate,Employed,Uttar Pradesh
+18,Male,19866.19,Higher Secondary,Employed,Kerala
+30,Female,10206.8,Postgraduate,Unemployed,West Bengal
+38,Female,34356.08,Graduate,Employed,Maharashtra
+30,Female,21711.49,Higher Secondary,Employed,Telangana
+61,Male,75783.63,Graduate,Employed,Andhra Pradesh
+57,Male,59474.58,Graduate,Employed,Maharashtra
+18,Female,17178.73,Postgraduate,Employed,Andhra Pradesh
+23,Male,3200.86,Secondary,Employed,Telangana
+46,Male,19115.25,Postgraduate,Student,Odisha
+37,Male,22545.76,Primary,Employed,Telangana
+34,Female,13503.56,Higher Secondary,Student,Kerala
+18,Male,0.0,Secondary,Employed,Maharashtra
+32,Female,5952.54,Primary,Retired,Telangana
+51,Male,21476.24,Primary,Homemaker,Rajasthan
+57,Male,33148.49,Higher Secondary,Self-Employed,Tamil Nadu
+23,Female,14136.79,Primary,Student,Karnataka
+45,Male,48030.32,Graduate,Employed,Punjab
+18,Male,9576.4,No Formal Education,Self-Employed,Karnataka
+33,Male,29630.91,Higher Secondary,Self-Employed,Punjab
+18,Female,23243.12,Postgraduate,Employed,Delhi
+38,Male,36066.7,Postgraduate,Unemployed,West Bengal
+18,Female,11908.57,Secondary,Employed,Delhi
+53,Female,36400.68,Secondary,Employed,Telangana
+24,Male,750.77,Graduate,Self-Employed,Punjab
+38,Male,42378.33,Higher Secondary,Employed,Uttar Pradesh
+35,Female,14997.68,Graduate,Employed,Punjab
+18,Male,3900.92,Secondary,Employed,Gujarat
+35,Female,22857.04,Secondary,Unemployed,Gujarat
+27,Male,13827.07,Primary,Student,Karnataka
+45,Male,21610.32,Graduate,Employed,Karnataka
+28,Female,2057.17,Postgraduate,Employed,West Bengal
+53,Male,46743.19,Primary,Employed,Telangana
+27,Male,12609.95,Graduate,Employed,Kerala
+32,Male,4668.21,Graduate,Student,Punjab
+23,Male,3314.42,Graduate,Employed,Kerala
+41,Female,26014.92,Higher Secondary,Employed,Kerala
+57,Male,16788.86,Higher Secondary,Student,Kerala
+40,Female,28494.04,Secondary,Employed,West Bengal
+43,Male,33931.81,Postgraduate,Employed,Rajasthan
+30,Male,2745.13,Graduate,Student,Assam
+53,Female,45336.23,Graduate,Self-Employed,Kerala
+18,Male,25972.91,Graduate,Retired,Assam
+43,Male,8167.17,No Formal Education,Homemaker,Telangana
+37,Male,40337.67,Secondary,Employed,Gujarat
+41,Male,18339.13,Secondary,Student,Karnataka
+22,Female,8868.03,Graduate,Employed,Tamil Nadu
+36,Female,11518.91,Graduate,Homemaker,Karnataka
+24,Male,12200.81,Graduate,Self-Employed,Delhi
+45,Female,18058.22,Primary,Homemaker,Karnataka
+47,Male,0.0,No Formal Education,Unemployed,Karnataka
+18,Male,0.0,Postgraduate,Unemployed,Maharashtra
+64,Male,18100.63,Higher Secondary,Student,Kerala
+35,Female,6263.52,Graduate,Student,Andhra Pradesh
+58,Female,59425.81,Higher Secondary,Employed,Gujarat
+22,Female,9155.45,Higher Secondary,Employed,Rajasthan
+50,Female,41919.49,Higher Secondary,Employed,Rajasthan
+59,Male,4056.29,Secondary,Student,Gujarat
+60,Male,45413.67,Secondary,Self-Employed,Maharashtra
+68,Female,13213.9,Graduate,Unemployed,Kerala
+68,Female,51449.1,Primary,Employed,Maharashtra
+40,Female,28690.64,Primary,Employed,Telangana
+23,Male,11102.43,Primary,Student,Karnataka
+56,Female,56234.25,Secondary,Employed,West Bengal
+61,Male,35856.18,Graduate,Student,West Bengal
+35,Male,15935.64,Higher Secondary,Employed,Maharashtra
+63,Female,55666.48,Secondary,Employed,Kerala
+22,Female,3717.87,Secondary,Employed,Gujarat
+31,Female,0.0,No Formal Education,Unemployed,Delhi
+76,Female,1125.36,No Formal Education,Homemaker,Odisha
+58,Male,41048.14,Secondary,Employed,West Bengal
+27,Female,3533.75,Graduate,Employed,Gujarat
+58,Female,54012.67,Higher Secondary,Employed,Telangana
+27,Female,17184.08,Higher Secondary,Employed,Karnataka
+23,Female,4307.87,Secondary,Retired,Uttar Pradesh
+48,Female,11132.33,Higher Secondary,Student,Maharashtra
+18,Female,0.0,Graduate,Employed,Kerala
+44,Female,33720.7,Graduate,Employed,Maharashtra
+24,Male,10387.26,Secondary,Self-Employed,Tamil Nadu
+26,Female,697.29,Higher Secondary,Homemaker,Maharashtra
+35,Male,31704.33,Graduate,Employed,Maharashtra
+72,Male,0.0,Primary,Student,Telangana
+79,Female,61242.72,Higher Secondary,Employed,Kerala
+20,Female,10191.4,Graduate,Employed,Kerala
+82,Male,57577.53,Secondary,Employed,Kerala
+54,Male,22317.3,No Formal Education,Student,Karnataka
+53,Male,27230.1,Higher Secondary,Student,Kerala
+69,Male,70101.07,Higher Secondary,Employed,Karnataka
+29,Male,7605.24,Graduate,Homemaker,Andhra Pradesh
+19,Male,27345.19,Graduate,Retired,Uttar Pradesh
+51,Female,18759.79,Higher Secondary,Homemaker,Delhi
+56,Female,53589.5,Graduate,Retired,Kerala
+53,Female,52304.66,Graduate,Self-Employed,Tamil Nadu
+44,Female,33529.97,Graduate,Employed,Telangana
+32,Male,15412.31,Higher Secondary,Employed,Maharashtra
+41,Female,0.0,Higher Secondary,Student,West Bengal
+36,Male,10565.9,Primary,Student,Rajasthan
+22,Female,5122.05,Postgraduate,Unemployed,Delhi
+28,Female,0.0,Secondary,Retired,Kerala
+48,Male,63680.41,Graduate,Employed,Rajasthan
+50,Female,5847.98,Primary,Homemaker,Tamil Nadu
+59,Female,46872.62,Higher Secondary,Employed,Maharashtra
+36,Female,34523.5,Graduate,Employed,Maharashtra
+30,Male,10160.51,Graduate,Homemaker,Odisha
+19,Male,0.0,Secondary,Employed,Punjab
+18,Female,2883.73,Higher Secondary,Student,Rajasthan
+29,Female,13611.07,Secondary,Employed,Tamil Nadu
+51,Male,38472.89,Secondary,Self-Employed,Maharashtra
+48,Male,38340.93,Graduate,Employed,Uttar Pradesh
+45,Male,28289.12,Graduate,Employed,Telangana
+54,Male,9905.93,Primary,Homemaker,Delhi
+51,Female,29084.36,Higher Secondary,Self-Employed,Kerala
+48,Female,15872.08,Higher Secondary,Student,Odisha
+42,Female,32100.21,Secondary,Self-Employed,Uttar Pradesh
+32,Female,20036.69,Graduate,Homemaker,Punjab
+18,Male,17757.02,Higher Secondary,Employed,Maharashtra
+40,Male,22179.86,Secondary,Self-Employed,Uttar Pradesh
+44,Female,0.0,Higher Secondary,Homemaker,Tamil Nadu
+42,Female,58873.39,Graduate,Employed,Delhi
+27,Female,14900.08,Higher Secondary,Homemaker,Tamil Nadu
+55,Female,48018.22,Secondary,Employed,Karnataka
+18,Female,4588.38,Graduate,Self-Employed,Karnataka
+27,Female,25478.94,Higher Secondary,Employed,Delhi
+31,Male,9837.95,Graduate,Retired,Uttar Pradesh
+23,Female,3429.83,Secondary,Employed,Maharashtra
+41,Male,0.0,Secondary,Student,Andhra Pradesh
+68,Female,21390.16,Graduate,Homemaker,West Bengal
+18,Male,14979.09,Higher Secondary,Self-Employed,Tamil Nadu
+50,Female,22080.19,Secondary,Retired,Odisha
+69,Female,60234.64,Secondary,Employed,Kerala
+35,Male,40569.43,Postgraduate,Employed,Assam
+18,Male,5516.42,Graduate,Employed,Gujarat
+18,Male,0.0,Graduate,Unemployed,Gujarat
+48,Male,40263.59,Secondary,Employed,Maharashtra
+44,Female,33417.12,Higher Secondary,Employed,Maharashtra
+55,Male,20114.92,Secondary,Student,Andhra Pradesh
+18,Female,8953.7,Secondary,Student,Gujarat
+24,Male,0.0,Primary,Employed,Maharashtra
+38,Female,4203.49,Primary,Homemaker,Karnataka
+53,Male,12496.32,No Formal Education,Retired,Rajasthan
+46,Female,31619.76,Secondary,Employed,Karnataka
+37,Male,15503.28,Higher Secondary,Employed,Uttar Pradesh
+18,Male,7448.97,Graduate,Homemaker,Kerala
+53,Male,48521.09,Higher Secondary,Employed,Karnataka
+33,Female,15950.2,Graduate,Employed,Kerala
+39,Male,38365.43,Graduate,Employed,Tamil Nadu
+25,Male,31749.35,Secondary,Employed,Uttar Pradesh
+31,Male,12014.1,Higher Secondary,Student,West Bengal
+54,Female,34945.98,Postgraduate,Student,Tamil Nadu
+18,Female,0.0,Primary,Student,Rajasthan
+18,Female,1291.98,Primary,Employed,Kerala
+43,Male,17842.37,Graduate,Unemployed,Karnataka
+18,Male,9351.03,Graduate,Employed,Kerala
+64,Male,62691.73,Graduate,Employed,Rajasthan
+18,Female,19845.33,Secondary,Unemployed,Rajasthan
+42,Male,19601.02,Graduate,Homemaker,West Bengal
+50,Male,51374.82,Graduate,Employed,Telangana
+45,Female,41535.53,Higher Secondary,Self-Employed,Maharashtra
+18,Male,0.0,No Formal Education,Employed,Tamil Nadu
+54,Female,62013.12,Graduate,Employed,Tamil Nadu
+35,Female,11183.83,Higher Secondary,Self-Employed,Maharashtra
+18,Male,0.0,Primary,Self-Employed,Tamil Nadu
+24,Male,10777.07,Higher Secondary,Employed,Tamil Nadu
+34,Female,36860.75,Postgraduate,Retired,Maharashtra
+18,Female,11132.21,Graduate,Self-Employed,Tamil Nadu
+48,Female,35857.47,Graduate,Retired,Delhi
+48,Male,54178.25,Postgraduate,Employed,Tamil Nadu
+48,Female,49795.67,Primary,Employed,Tamil Nadu
+35,Female,24670.07,Secondary,Employed,Andhra Pradesh
+33,Female,22385.74,Higher Secondary,Employed,Tamil Nadu
+41,Female,39809.63,Higher Secondary,Employed,Uttar Pradesh
+42,Female,10401.99,Graduate,Retired,Uttar Pradesh
+50,Female,34080.24,Graduate,Employed,West Bengal
+40,Female,21655.93,Secondary,Employed,Punjab
+18,Male,3392.44,Graduate,Homemaker,Delhi
+56,Female,6603.1,Secondary,Unemployed,Assam
+31,Male,12253.61,Secondary,Employed,West Bengal
+29,Male,9819.85,Secondary,Self-Employed,West Bengal
+18,Female,0.0,No Formal Education,Unemployed,Punjab
+23,Female,9096.47,Higher Secondary,Employed,Tamil Nadu
+40,Female,16984.53,Graduate,Employed,Andhra Pradesh
+18,Male,2149.36,Primary,Employed,Delhi
+49,Female,14165.0,Higher Secondary,Homemaker,Andhra Pradesh
+58,Female,4292.41,Higher Secondary,Unemployed,Andhra Pradesh
+30,Male,21074.2,Postgraduate,Employed,Odisha
+37,Female,27658.49,Primary,Employed,Uttar Pradesh
+32,Male,26127.75,Secondary,Employed,Maharashtra
+25,Male,24012.67,Graduate,Employed,Maharashtra
+18,Female,14631.37,Primary,Employed,Maharashtra
+18,Male,0.0,No Formal Education,Retired,Delhi
+47,Male,47124.45,Graduate,Employed,Delhi
+20,Female,1359.34,Higher Secondary,Employed,Tamil Nadu
+59,Female,41012.56,Graduate,Employed,Kerala
+22,Male,2489.12,Graduate,Unemployed,Punjab
+19,Female,10151.35,Higher Secondary,Unemployed,Maharashtra
+38,Female,33345.61,Primary,Self-Employed,Uttar Pradesh
+33,Male,14938.13,Primary,Retired,Kerala
+18,Male,3786.23,Primary,Student,Delhi
+39,Female,31692.37,Secondary,Employed,Odisha
+48,Female,41230.56,Higher Secondary,Employed,Delhi
+60,Female,46310.45,Higher Secondary,Employed,Kerala
+57,Female,36551.13,No Formal Education,Employed,Karnataka
+39,Male,7645.01,Higher Secondary,Unemployed,Karnataka
+48,Female,32028.8,Secondary,Self-Employed,Assam
+41,Male,45565.91,Higher Secondary,Employed,Tamil Nadu
+35,Male,15856.27,Postgraduate,Employed,Uttar Pradesh
+31,Female,18873.83,Graduate,Self-Employed,West Bengal
+18,Male,15581.86,Higher Secondary,Self-Employed,West Bengal
+62,Female,44912.54,Postgraduate,Student,Rajasthan
+18,Male,12923.52,Higher Secondary,Employed,Telangana
+35,Male,17100.28,Postgraduate,Employed,Tamil Nadu
+29,Female,19968.92,Postgraduate,Employed,Maharashtra
+21,Male,1066.31,Graduate,Employed,Tamil Nadu
+46,Male,21238.35,Secondary,Employed,Andhra Pradesh
+19,Male,2118.69,Higher Secondary,Homemaker,Gujarat
+46,Female,12448.06,Higher Secondary,Unemployed,Assam
+45,Male,37401.37,Secondary,Employed,Assam
+28,Male,1676.3,Graduate,Homemaker,Maharashtra
+24,Female,15409.81,Graduate,Employed,Maharashtra
+46,Male,34078.96,Higher Secondary,Employed,Maharashtra
+28,Female,21905.17,Graduate,Employed,Maharashtra
+33,Male,22635.11,Graduate,Self-Employed,Kerala
+23,Female,15468.69,Graduate,Homemaker,Odisha
+22,Female,4392.97,Higher Secondary,Employed,Punjab
+30,Male,0.0,Graduate,Unemployed,Uttar Pradesh
+26,Male,0.0,Higher Secondary,Unemployed,Rajasthan
+52,Male,51039.67,Secondary,Employed,Kerala
+39,Female,19285.53,Higher Secondary,Employed,Kerala
+49,Female,29052.97,Graduate,Unemployed,Karnataka
+18,Female,2226.01,Primary,Unemployed,Gujarat
+36,Female,23460.91,No Formal Education,Self-Employed,Maharashtra
+18,Male,9607.03,Secondary,Employed,Maharashtra
+23,Male,5516.8,Higher Secondary,Student,Gujarat
+34,Male,21462.66,Graduate,Employed,Gujarat
+38,Male,16047.02,Graduate,Employed,West Bengal
+60,Female,4574.22,Higher Secondary,Homemaker,Tamil Nadu
+50,Female,1326.59,Graduate,Unemployed,Uttar Pradesh
+25,Female,0.0,Secondary,Student,West Bengal
+47,Male,8387.98,Secondary,Retired,Kerala
+23,Male,6618.36,Graduate,Employed,Kerala
+31,Male,1901.23,Secondary,Retired,Tamil Nadu
+49,Female,339.23,Graduate,Homemaker,Maharashtra
+36,Male,26911.69,Graduate,Employed,Uttar Pradesh
+38,Other,19403.33,Graduate,Retired,Assam
+25,Female,6752.39,Higher Secondary,Employed,Delhi
+18,Male,0.0,Secondary,Student,Kerala
+18,Male,16003.32,Secondary,Self-Employed,Telangana
+36,Female,9689.13,Secondary,Homemaker,Telangana
+47,Female,6550.7,Secondary,Unemployed,Rajasthan
+36,Female,10060.96,Higher Secondary,Unemployed,Maharashtra
+18,Male,23372.75,Higher Secondary,Employed,Gujarat
+22,Male,8068.71,Graduate,Employed,Kerala
+52,Female,52621.04,Higher Secondary,Employed,West Bengal
+18,Male,0.0,Higher Secondary,Homemaker,Rajasthan
+32,Female,0.0,Higher Secondary,Student,Tamil Nadu
+18,Male,0.0,Secondary,Unemployed,Uttar Pradesh
+39,Female,46971.93,Postgraduate,Employed,Rajasthan
+37,Male,35694.85,Graduate,Employed,Rajasthan
+60,Male,18106.87,Secondary,Homemaker,Kerala
+29,Female,14459.0,Graduate,Employed,Delhi
+49,Female,6401.92,Graduate,Unemployed,Tamil Nadu
+56,Female,0.0,Higher Secondary,Homemaker,Gujarat
+23,Male,20730.91,Secondary,Employed,Rajasthan
+20,Male,0.0,Higher Secondary,Employed,Karnataka
+18,Male,4404.17,Secondary,Employed,Telangana
+37,Female,16761.73,Secondary,Employed,Maharashtra
+31,Female,14689.47,Secondary,Employed,Gujarat
+22,Male,4298.67,Graduate,Unemployed,Karnataka
+18,Male,13818.9,Secondary,Employed,Andhra Pradesh
+38,Male,3757.91,Graduate,Unemployed,Tamil Nadu
+19,Female,14516.62,Higher Secondary,Employed,Uttar Pradesh
+61,Male,11271.98,Secondary,Homemaker,Karnataka
+56,Female,37580.86,Higher Secondary,Retired,Rajasthan
+20,Male,2563.05,Secondary,Employed,Tamil Nadu
+45,Male,40123.41,Graduate,Self-Employed,Karnataka
+36,Female,37586.5,Postgraduate,Self-Employed,Gujarat
+48,Female,22879.86,Higher Secondary,Retired,Kerala
+32,Male,25767.8,Higher Secondary,Employed,Delhi
+54,Male,64832.46,Graduate,Employed,Karnataka
+44,Female,46588.88,Graduate,Employed,Karnataka
+20,Male,9769.7,Secondary,Employed,Telangana
+45,Male,11971.76,Higher Secondary,Homemaker,Uttar Pradesh
+52,Male,53187.14,Graduate,Employed,West Bengal
+38,Male,31240.94,Higher Secondary,Employed,West Bengal
+27,Female,8986.53,Higher Secondary,Employed,Karnataka
+54,Female,72508.48,Graduate,Employed,Kerala
+21,Female,8844.74,Secondary,Employed,West Bengal
+27,Female,15044.53,Primary,Employed,Maharashtra
+40,Female,16692.36,No Formal Education,Employed,Odisha
+18,Male,6357.39,Graduate,Student,West Bengal
+35,Female,0.0,Secondary,Homemaker,Punjab
+18,Female,28780.67,Postgraduate,Employed,Tamil Nadu
+47,Male,23243.83,No Formal Education,Self-Employed,Maharashtra
+18,Male,6696.35,Graduate,Retired,Tamil Nadu
+27,Female,14806.36,Secondary,Employed,Andhra Pradesh
+36,Male,16534.09,Secondary,Self-Employed,Punjab
+37,Male,33453.58,Postgraduate,Employed,Punjab
+45,Male,15839.52,Primary,Self-Employed,Maharashtra
+47,Male,955.06,Secondary,Unemployed,Karnataka
+18,Female,0.0,Secondary,Student,Delhi
+61,Male,32279.32,No Formal Education,Self-Employed,Telangana
+18,Male,0.0,Secondary,Student,Maharashtra
+43,Male,42691.17,Higher Secondary,Employed,Maharashtra
+37,Male,35389.92,Graduate,Employed,Punjab
+50,Other,6239.89,No Formal Education,Homemaker,Kerala
+40,Female,27236.73,Secondary,Employed,Karnataka
+37,Male,5386.2,Higher Secondary,Unemployed,Uttar Pradesh
+34,Male,20833.98,Primary,Employed,West Bengal
+22,Male,2300.14,Graduate,Employed,Tamil Nadu
+26,Female,25965.51,Secondary,Employed,Punjab
+51,Male,36629.98,Secondary,Self-Employed,Tamil Nadu
+33,Female,14334.71,Higher Secondary,Employed,Assam
+35,Male,3483.69,Higher Secondary,Homemaker,Delhi
+43,Female,24340.88,Higher Secondary,Unemployed,Uttar Pradesh
+25,Female,19618.5,Graduate,Self-Employed,Rajasthan
+43,Female,41495.71,Postgraduate,Employed,Telangana
+27,Female,797.07,Graduate,Unemployed,West Bengal
+27,Male,4863.29,Higher Secondary,Student,West Bengal
+36,Female,30782.46,No Formal Education,Self-Employed,Rajasthan
+49,Male,32838.66,Secondary,Employed,Karnataka
+67,Female,56459.28,Primary,Employed,Telangana
+49,Male,43041.7,Graduate,Employed,Maharashtra
+18,Female,6446.79,Graduate,Employed,Gujarat
+43,Female,28927.24,Secondary,Employed,Telangana
+24,Male,9863.68,Secondary,Self-Employed,Gujarat
+35,Male,17722.42,Primary,Employed,Karnataka
+41,Female,22894.95,Secondary,Employed,Gujarat
+64,Female,75084.02,Graduate,Employed,Maharashtra
+61,Male,11807.93,Secondary,Unemployed,Telangana
+48,Female,18835.92,Primary,Employed,Telangana
+19,Female,3184.69,Graduate,Employed,Kerala
+39,Female,10066.36,Graduate,Homemaker,Tamil Nadu
+42,Male,26162.98,Primary,Unemployed,Maharashtra
+56,Female,44725.82,Primary,Employed,Uttar Pradesh
+20,Male,5029.35,Graduate,Employed,Andhra Pradesh
+18,Male,7918.95,Primary,Homemaker,Gujarat
+34,Female,33044.0,Postgraduate,Employed,Rajasthan
+21,Male,11937.35,Secondary,Homemaker,West Bengal
+36,Female,17330.42,Secondary,Student,Uttar Pradesh
+18,Male,8903.45,Postgraduate,Self-Employed,Delhi
+46,Male,36407.9,Graduate,Self-Employed,Tamil Nadu
+27,Female,13065.52,Secondary,Employed,Telangana
+50,Female,46104.46,Secondary,Employed,Kerala
+54,Female,10402.12,Secondary,Unemployed,Uttar Pradesh
+18,Male,23374.43,Graduate,Employed,Uttar Pradesh
+47,Female,30857.85,Higher Secondary,Retired,Maharashtra
+18,Female,0.0,Higher Secondary,Self-Employed,Tamil Nadu
+18,Female,9706.98,Secondary,Employed,Delhi
+35,Female,22725.88,Postgraduate,Student,Maharashtra
+37,Male,30121.58,Postgraduate,Employed,Delhi
+45,Male,28060.64,Secondary,Employed,Kerala
+44,Female,3370.7,Primary,Self-Employed,Karnataka
+18,Female,6990.86,Higher Secondary,Student,Andhra Pradesh
+37,Male,2632.83,Secondary,Student,Kerala
+60,Female,72512.15,Graduate,Employed,Assam
+46,Female,39428.12,Graduate,Employed,West Bengal
+18,Male,15449.98,Secondary,Unemployed,Uttar Pradesh
+43,Male,45215.83,Higher Secondary,Self-Employed,Maharashtra
+49,Female,3708.76,Primary,Student,Andhra Pradesh
+48,Female,29170.79,Secondary,Retired,Maharashtra
+22,Male,136.65,Graduate,Employed,West Bengal
+35,Female,27667.3,Higher Secondary,Self-Employed,Karnataka
+34,Female,22105.75,Higher Secondary,Employed,Punjab
+28,Male,0.0,No Formal Education,Employed,Assam
+25,Male,5668.6,Secondary,Self-Employed,Gujarat
+37,Male,21957.13,Higher Secondary,Self-Employed,Rajasthan
+36,Male,11879.81,Secondary,Student,Maharashtra
+18,Female,10127.05,Graduate,Employed,Uttar Pradesh
+64,Female,78823.38,Graduate,Self-Employed,Assam
+74,Male,80278.03,Postgraduate,Retired,Maharashtra
+19,Male,10134.72,Graduate,Homemaker,Rajasthan
+18,Male,22611.14,Higher Secondary,Employed,Uttar Pradesh
+49,Female,3585.18,Postgraduate,Student,Karnataka
+48,Female,54.23,Graduate,Student,Maharashtra
+24,Male,8185.85,No Formal Education,Employed,Karnataka
+42,Female,41724.85,Graduate,Employed,Tamil Nadu
+49,Male,40054.06,Higher Secondary,Employed,West Bengal
+31,Male,9747.39,Secondary,Self-Employed,Rajasthan
+18,Male,6101.52,Graduate,Employed,Andhra Pradesh
+34,Male,2656.03,Secondary,Homemaker,Andhra Pradesh
+26,Female,1737.38,Secondary,Unemployed,Uttar Pradesh
+55,Female,10265.36,Graduate,Unemployed,Assam
+47,Female,27588.64,Secondary,Self-Employed,Maharashtra
+39,Other,13286.77,Graduate,Unemployed,Tamil Nadu
+44,Male,5350.98,Primary,Homemaker,Karnataka
+68,Male,65389.49,Secondary,Employed,Andhra Pradesh
+34,Female,27433.01,Higher Secondary,Employed,Kerala
+23,Female,0.0,Graduate,Employed,Rajasthan
+64,Male,43256.01,Primary,Employed,Delhi
+23,Male,0.0,Higher Secondary,Employed,Delhi
+43,Male,18412.86,Higher Secondary,Retired,Uttar Pradesh
+50,Male,26270.18,Graduate,Student,Tamil Nadu
+18,Male,1831.3,Secondary,Employed,Odisha
+34,Male,0.0,Primary,Homemaker,Kerala
+33,Female,0.0,Graduate,Student,Kerala
+35,Female,9889.41,Secondary,Employed,Odisha
+36,Male,12740.21,Graduate,Retired,Maharashtra
+29,Male,27848.74,Higher Secondary,Employed,Punjab
+34,Male,9317.92,Graduate,Student,West Bengal
+35,Female,11982.08,Graduate,Unemployed,Tamil Nadu
+36,Female,16602.08,Graduate,Employed,Telangana
+69,Female,58508.47,Primary,Employed,Kerala
+26,Male,8801.57,No Formal Education,Retired,Maharashtra
+18,Female,0.0,Postgraduate,Unemployed,Maharashtra
+35,Male,0.0,No Formal Education,Student,Uttar Pradesh
+36,Female,37675.1,Higher Secondary,Employed,Uttar Pradesh
+33,Female,20409.31,Graduate,Employed,Telangana
+36,Female,25627.42,Secondary,Employed,Maharashtra
+50,Female,55404.61,Higher Secondary,Employed,Andhra Pradesh
+65,Male,52404.16,No Formal Education,Employed,Delhi
+18,Female,0.0,Postgraduate,Employed,Punjab
+20,Female,0.0,Graduate,Employed,Kerala
+43,Male,19184.68,Higher Secondary,Homemaker,Odisha
+20,Female,8315.38,Secondary,Self-Employed,West Bengal
+29,Female,0.0,Secondary,Student,Tamil Nadu
+22,Male,20825.73,Graduate,Employed,Maharashtra
+29,Other,2815.12,Secondary,Unemployed,Maharashtra
+26,Female,9466.32,Secondary,Employed,Maharashtra
+25,Female,18101.7,Graduate,Retired,Gujarat
+18,Male,13079.43,Higher Secondary,Student,Maharashtra
+19,Male,12055.93,Higher Secondary,Employed,Odisha
+30,Male,25158.02,Secondary,Employed,Kerala
+23,Male,11242.89,Higher Secondary,Employed,Maharashtra
+46,Female,7453.41,Graduate,Homemaker,Rajasthan
+27,Female,0.0,Graduate,Self-Employed,Uttar Pradesh
+40,Female,24391.12,Higher Secondary,Retired,Tamil Nadu
+51,Male,57237.47,Graduate,Employed,Delhi
+18,Male,0.0,Secondary,Student,Gujarat
+48,Female,28156.18,Secondary,Employed,Kerala
+31,Female,4774.08,Graduate,Employed,Karnataka
+41,Male,13888.03,Primary,Employed,Tamil Nadu
+21,Male,7505.68,Higher Secondary,Self-Employed,Delhi
+55,Female,25122.8,Secondary,Retired,Karnataka
+21,Male,0.0,Primary,Self-Employed,Karnataka
+49,Female,43941.23,Secondary,Employed,Kerala
+18,Male,2482.44,Secondary,Homemaker,Karnataka
+55,Male,26312.06,Secondary,Retired,West Bengal
+43,Male,17820.86,Primary,Student,Assam
+40,Male,32512.77,Primary,Employed,Maharashtra
+38,Male,2463.59,Primary,Unemployed,Tamil Nadu
+30,Male,30138.86,Higher Secondary,Employed,Rajasthan
+37,Male,23878.48,Higher Secondary,Employed,Uttar Pradesh
+32,Female,0.0,Graduate,Student,Telangana
+44,Male,13146.04,Secondary,Student,Maharashtra
+27,Male,21090.93,Postgraduate,Employed,Rajasthan
+20,Female,15611.46,Higher Secondary,Employed,Karnataka
+22,Male,6437.62,Graduate,Employed,Andhra Pradesh
+19,Male,7008.82,Graduate,Employed,Tamil Nadu
+23,Male,0.0,Graduate,Employed,Uttar Pradesh
+49,Female,14251.9,Graduate,Unemployed,Uttar Pradesh
+34,Male,16676.71,Secondary,Self-Employed,Kerala
+33,Male,26765.59,Secondary,Employed,Rajasthan
+44,Female,13023.86,Primary,Employed,Uttar Pradesh
+60,Male,79981.82,Graduate,Employed,Telangana
+57,Male,15274.18,No Formal Education,Retired,Karnataka
+20,Female,18867.34,Postgraduate,Homemaker,Uttar Pradesh
+39,Female,26316.88,Secondary,Employed,Tamil Nadu
+20,Female,7320.22,Graduate,Employed,Telangana
+40,Female,23860.74,Graduate,Employed,Kerala
+37,Female,38841.99,Higher Secondary,Employed,Telangana
+75,Female,44298.78,Graduate,Student,Uttar Pradesh
+22,Male,2569.19,Postgraduate,Employed,Maharashtra
+58,Female,53144.46,Higher Secondary,Self-Employed,Karnataka
+47,Male,45427.86,Higher Secondary,Employed,Karnataka
+51,Male,31543.6,Secondary,Employed,Maharashtra
+33,Male,7478.18,Secondary,Self-Employed,Uttar Pradesh
+32,Male,25365.06,Secondary,Self-Employed,West Bengal
+26,Female,17259.6,Higher Secondary,Self-Employed,Odisha
+25,Female,4506.88,Secondary,Employed,Karnataka
+18,Female,9610.96,Secondary,Self-Employed,Uttar Pradesh
+52,Male,56324.96,Higher Secondary,Employed,Maharashtra
+41,Male,47486.81,Secondary,Self-Employed,Rajasthan
+26,Male,22206.51,Secondary,Employed,Andhra Pradesh
+30,Female,0.0,Primary,Employed,Maharashtra
+45,Female,44922.16,Postgraduate,Employed,Karnataka
+55,Male,63210.8,Graduate,Self-Employed,Tamil Nadu
+36,Female,17049.36,Secondary,Employed,Odisha
+46,Other,37897.08,Graduate,Employed,Rajasthan
+32,Female,21659.06,Graduate,Employed,Tamil Nadu
+52,Male,15672.81,Higher Secondary,Student,Karnataka
+31,Female,4073.83,Higher Secondary,Employed,Gujarat
+18,Female,0.0,Graduate,Unemployed,Karnataka
+18,Female,19889.77,Higher Secondary,Employed,Tamil Nadu
+38,Female,0.0,Graduate,Student,Kerala
+21,Male,319.85,Graduate,Employed,Kerala
+18,Male,28082.9,Secondary,Employed,Uttar Pradesh
+27,Female,16549.47,Graduate,Employed,Tamil Nadu
+70,Male,48196.98,Graduate,Self-Employed,Uttar Pradesh
+47,Male,8491.68,Higher Secondary,Homemaker,Tamil Nadu
+42,Female,15325.27,Graduate,Employed,Delhi
+18,Male,8504.65,Primary,Employed,Maharashtra
+55,Female,53285.79,Postgraduate,Employed,Maharashtra
+39,Female,30895.65,Primary,Employed,Andhra Pradesh
+18,Male,2717.05,Secondary,Student,Rajasthan
+18,Male,0.0,Graduate,Employed,Delhi
+55,Female,55004.94,No Formal Education,Employed,Kerala
+18,Female,21559.3,Higher Secondary,Employed,Maharashtra
+33,Male,28451.36,Higher Secondary,Self-Employed,Telangana
+34,Female,15445.8,Graduate,Employed,Gujarat
+58,Male,59348.12,Graduate,Employed,Uttar Pradesh
+30,Male,24039.27,Secondary,Employed,Telangana
+60,Male,57527.71,Secondary,Employed,Gujarat
+22,Female,15751.19,Postgraduate,Employed,Delhi
+30,Male,3666.66,Secondary,Employed,Tamil Nadu
+38,Female,27387.67,Graduate,Employed,Odisha
+71,Female,76583.27,Graduate,Employed,Telangana
+26,Female,11322.76,Primary,Student,Karnataka
+32,Female,9967.43,Secondary,Employed,Delhi
+18,Female,6414.44,Graduate,Self-Employed,Kerala
+18,Female,26808.92,Postgraduate,Employed,Maharashtra
+31,Female,18532.51,Secondary,Employed,Kerala
+47,Male,39412.57,Graduate,Employed,Uttar Pradesh
+50,Female,26971.84,Postgraduate,Homemaker,Uttar Pradesh
+30,Male,1695.84,Secondary,Homemaker,Odisha
+31,Female,0.0,Higher Secondary,Homemaker,West Bengal
+37,Male,19404.03,Secondary,Self-Employed,Rajasthan
+36,Female,0.0,Higher Secondary,Student,Telangana
+41,Female,33977.02,Secondary,Self-Employed,Rajasthan
+33,Female,16255.12,Higher Secondary,Homemaker,Gujarat
+18,Male,23742.3,Graduate,Employed,Rajasthan
+36,Male,43144.84,Postgraduate,Employed,Karnataka
+23,Female,4804.58,Graduate,Student,Uttar Pradesh
+37,Female,18052.71,Secondary,Self-Employed,Rajasthan
+25,Female,14345.95,Higher Secondary,Unemployed,Maharashtra
+36,Male,21679.55,Secondary,Student,Uttar Pradesh
+32,Female,16564.88,Primary,Student,Kerala
+41,Male,33494.02,Postgraduate,Employed,Uttar Pradesh
+43,Female,14340.34,Secondary,Retired,Punjab
+24,Female,13676.27,Graduate,Employed,Assam
+33,Male,30225.87,Postgraduate,Retired,Karnataka
+18,Male,8863.57,Higher Secondary,Employed,Andhra Pradesh
+38,Male,42949.87,Higher Secondary,Employed,Maharashtra
+39,Male,27062.12,Primary,Employed,West Bengal
+29,Male,10077.73,Graduate,Employed,Uttar Pradesh
+45,Female,35629.04,Primary,Employed,Andhra Pradesh
+22,Male,0.0,Secondary,Employed,Tamil Nadu
+42,Male,26852.37,Higher Secondary,Self-Employed,Uttar Pradesh
+43,Male,6967.41,Secondary,Student,Maharashtra
+29,Female,0.0,Secondary,Employed,Kerala
+43,Male,3996.52,Secondary,Student,Telangana
+24,Male,2926.81,Higher Secondary,Self-Employed,Gujarat
+31,Female,23031.15,Graduate,Employed,Uttar Pradesh
+18,Female,113.58,Higher Secondary,Employed,Uttar Pradesh
+20,Male,12817.76,Higher Secondary,Employed,Andhra Pradesh
+19,Female,7703.19,Secondary,Employed,West Bengal
+35,Male,15659.69,Graduate,Employed,Uttar Pradesh
+28,Female,27845.6,Secondary,Employed,Andhra Pradesh
+33,Female,2033.55,Higher Secondary,Student,Kerala
+51,Female,6481.12,Secondary,Unemployed,Assam
+20,Male,6461.91,Higher Secondary,Self-Employed,Kerala
+28,Female,15613.15,Secondary,Retired,Telangana
+35,Male,29150.87,Graduate,Employed,Delhi
+49,Female,23406.42,Graduate,Student,Gujarat
+56,Male,9787.94,Higher Secondary,Student,Rajasthan
+25,Female,0.0,Graduate,Student,Punjab
+26,Female,10962.5,Higher Secondary,Retired,Punjab
+28,Female,6829.56,Higher Secondary,Employed,Karnataka
+58,Female,11652.16,Higher Secondary,Student,Karnataka
+53,Male,29610.03,Secondary,Employed,Uttar Pradesh
+24,Male,0.0,Graduate,Employed,Kerala
+40,Male,25440.47,Postgraduate,Employed,Gujarat
+19,Female,0.0,Higher Secondary,Employed,Maharashtra
+53,Male,17163.72,Primary,Retired,Kerala
+18,Female,0.0,Higher Secondary,Student,Gujarat
+47,Male,51236.84,Postgraduate,Employed,Maharashtra
+39,Male,18048.81,Postgraduate,Unemployed,Uttar Pradesh
+36,Female,22572.1,Graduate,Employed,Tamil Nadu
+40,Male,27575.11,Secondary,Student,Tamil Nadu
+26,Male,13720.7,Higher Secondary,Self-Employed,Karnataka
+66,Female,5122.15,Graduate,Student,Assam
+40,Female,24720.4,Postgraduate,Self-Employed,Uttar Pradesh
+33,Female,8904.37,Postgraduate,Employed,Gujarat
+61,Male,81835.37,Graduate,Employed,Kerala
+42,Female,23890.21,Secondary,Employed,Karnataka
+26,Female,3980.74,Primary,Employed,Kerala
+60,Female,71070.12,Graduate,Employed,Gujarat
+45,Female,26767.06,Higher Secondary,Self-Employed,Uttar Pradesh
+53,Female,16480.81,Postgraduate,Student,Maharashtra
+52,Male,24533.25,Secondary,Self-Employed,Karnataka
+38,Male,33605.58,Postgraduate,Employed,Karnataka
+37,Male,17995.62,Secondary,Student,Assam
+55,Male,47553.6,Higher Secondary,Employed,Kerala
+26,Male,8884.51,Postgraduate,Unemployed,Punjab
+27,Female,35221.41,Secondary,Employed,Punjab
+30,Male,5915.13,Secondary,Unemployed,Rajasthan
+34,Female,24761.41,Higher Secondary,Employed,Uttar Pradesh
+54,Male,43844.7,Graduate,Employed,Uttar Pradesh
+48,Female,48840.96,Graduate,Employed,Uttar Pradesh
+46,Male,32264.92,Graduate,Student,Uttar Pradesh
+37,Male,28182.8,Graduate,Employed,Karnataka
+34,Female,12423.73,No Formal Education,Employed,Assam
+31,Female,14855.09,No Formal Education,Self-Employed,Maharashtra
+56,Female,29825.91,Graduate,Homemaker,Tamil Nadu
+34,Male,15460.37,Higher Secondary,Employed,West Bengal
+35,Female,35205.9,Primary,Employed,Kerala
+30,Male,18357.15,Higher Secondary,Employed,Maharashtra
+46,Female,3687.55,Higher Secondary,Unemployed,Maharashtra
+52,Female,0.0,No Formal Education,Student,Tamil Nadu
+67,Female,5521.62,Secondary,Unemployed,Andhra Pradesh
+28,Female,161.09,Graduate,Employed,West Bengal
+57,Male,938.23,Higher Secondary,Homemaker,Kerala
+75,Female,30138.68,Secondary,Retired,Maharashtra
+36,Female,535.51,Secondary,Student,Maharashtra
+21,Male,23099.7,Graduate,Self-Employed,West Bengal
+45,Female,33892.75,Postgraduate,Homemaker,Uttar Pradesh
+39,Female,5870.41,Secondary,Homemaker,Assam
+42,Female,4275.7,Graduate,Student,Maharashtra
+19,Female,11745.52,Higher Secondary,Employed,Andhra Pradesh
+36,Female,10618.25,Higher Secondary,Self-Employed,Maharashtra
+32,Female,0.0,Secondary,Unemployed,Rajasthan
+31,Male,10665.88,Secondary,Employed,Karnataka
+29,Male,1786.05,Higher Secondary,Student,Delhi
+41,Female,42156.72,Secondary,Employed,Uttar Pradesh
+21,Female,16866.79,Postgraduate,Student,Punjab
+18,Male,15519.43,Graduate,Employed,Uttar Pradesh
+67,Male,4618.47,Primary,Homemaker,Kerala
+59,Female,41019.74,No Formal Education,Employed,Telangana
+53,Male,56815.71,Higher Secondary,Employed,Delhi
+39,Female,28355.28,Higher Secondary,Self-Employed,Gujarat
+57,Male,32406.32,Secondary,Employed,West Bengal
+18,Female,1153.79,No Formal Education,Student,Karnataka
+44,Female,19909.41,Secondary,Employed,Tamil Nadu
+55,Female,15325.11,Secondary,Homemaker,Tamil Nadu
+56,Male,0.0,Secondary,Unemployed,Kerala
+53,Male,32221.29,No Formal Education,Employed,Uttar Pradesh
+32,Female,1072.81,Higher Secondary,Homemaker,Kerala
+47,Female,0.0,Secondary,Unemployed,Odisha
+38,Male,38051.05,Higher Secondary,Employed,Kerala
+18,Male,0.0,Primary,Unemployed,Kerala
+18,Female,990.48,Higher Secondary,Employed,Gujarat
+19,Male,11863.72,Graduate,Student,Maharashtra
+18,Male,17632.08,Graduate,Unemployed,Andhra Pradesh
+23,Female,5054.39,Secondary,Student,Maharashtra
+66,Male,36616.63,No Formal Education,Self-Employed,Uttar Pradesh
+43,Female,5630.42,Secondary,Homemaker,Telangana
+27,Female,18782.38,Graduate,Student,Gujarat
+51,Male,34356.71,Secondary,Self-Employed,Assam
+22,Male,9073.69,Graduate,Student,Telangana
+47,Female,35657.39,Primary,Self-Employed,Punjab
+33,Male,8060.79,Secondary,Unemployed,Kerala
+21,Male,0.0,Graduate,Self-Employed,Gujarat
+18,Female,19428.97,No Formal Education,Student,Kerala
+59,Female,19068.71,Primary,Retired,Andhra Pradesh
+44,Female,26724.21,Secondary,Employed,Karnataka
+55,Female,40194.5,Secondary,Employed,West Bengal
+38,Male,23144.77,Secondary,Employed,Uttar Pradesh
+41,Female,0.0,Secondary,Unemployed,Rajasthan
+21,Female,2071.6,Higher Secondary,Employed,Kerala
+46,Male,35573.91,Graduate,Self-Employed,Maharashtra
+34,Male,28927.25,No Formal Education,Employed,Tamil Nadu
+33,Male,31663.17,Postgraduate,Employed,Kerala
+46,Female,10457.79,Higher Secondary,Unemployed,Andhra Pradesh
+18,Female,0.0,Postgraduate,Employed,Karnataka
+49,Female,39874.68,Higher Secondary,Employed,Uttar Pradesh
+20,Male,0.0,Higher Secondary,Student,Maharashtra
+40,Female,11837.23,Secondary,Self-Employed,Tamil Nadu
+44,Male,6847.0,Graduate,Student,Rajasthan
+69,Female,64163.92,Primary,Employed,Telangana
+18,Female,0.0,Postgraduate,Unemployed,Karnataka
+57,Female,35689.15,No Formal Education,Employed,Delhi
+42,Female,31126.76,Postgraduate,Employed,Karnataka
+26,Female,0.0,Higher Secondary,Student,Tamil Nadu
+18,Male,49.05,Higher Secondary,Student,West Bengal
+32,Female,24958.34,Secondary,Employed,Tamil Nadu
+33,Female,37209.96,Postgraduate,Employed,Karnataka
+47,Male,35266.51,Higher Secondary,Employed,Andhra Pradesh
+18,Other,0.0,Graduate,Employed,Uttar Pradesh
+31,Male,6437.5,Secondary,Employed,Karnataka
+41,Male,36368.3,Graduate,Employed,Karnataka
+18,Male,0.0,Graduate,Employed,Odisha
+24,Male,181.24,Graduate,Employed,Tamil Nadu
+43,Female,17864.83,Higher Secondary,Retired,Assam
+47,Female,38152.58,Graduate,Employed,West Bengal
+26,Male,1196.8,Graduate,Employed,Karnataka
+21,Male,23765.05,Postgraduate,Employed,Gujarat
+38,Female,27592.53,Secondary,Employed,Tamil Nadu
+23,Male,3609.64,Higher Secondary,Student,Gujarat
+50,Male,47793.14,Primary,Employed,Telangana
+47,Female,43021.24,Primary,Self-Employed,Punjab
+35,Male,39135.12,Higher Secondary,Employed,Karnataka
+31,Male,25615.24,Postgraduate,Employed,Delhi
+48,Male,41023.15,Higher Secondary,Employed,Delhi
+27,Female,0.0,Primary,Student,Andhra Pradesh
+47,Female,27512.43,Secondary,Employed,Andhra Pradesh
+38,Male,0.0,Primary,Homemaker,Karnataka
+37,Female,24843.9,Higher Secondary,Employed,West Bengal
+18,Female,13456.68,Secondary,Employed,Maharashtra
+49,Female,39805.2,Postgraduate,Employed,Gujarat
+31,Male,5980.57,Postgraduate,Homemaker,Uttar Pradesh
+53,Female,21654.73,Graduate,Student,Assam
+42,Female,28347.02,Graduate,Employed,Delhi
+47,Female,41204.85,Higher Secondary,Employed,Andhra Pradesh
+46,Female,61107.97,Graduate,Employed,Karnataka
+44,Male,23604.61,Graduate,Employed,Kerala
+40,Female,317.98,Higher Secondary,Homemaker,Andhra Pradesh
+39,Male,24167.15,Secondary,Self-Employed,Gujarat
+47,Female,41827.9,Graduate,Employed,Karnataka
+25,Male,0.0,Graduate,Student,Rajasthan
+44,Female,7055.69,Graduate,Homemaker,Kerala
+26,Female,19463.19,Graduate,Employed,Delhi
+49,Female,0.0,Primary,Unemployed,Andhra Pradesh
+48,Male,42087.57,Secondary,Self-Employed,Delhi
+56,Female,49.54,Secondary,Unemployed,Karnataka
+19,Female,17843.77,Secondary,Employed,Tamil Nadu
+47,Other,41804.64,Higher Secondary,Employed,Kerala
+49,Female,50872.49,Graduate,Employed,Karnataka
+37,Male,33288.01,Postgraduate,Employed,Kerala
+48,Female,34875.25,Secondary,Employed,Kerala
+47,Male,13492.75,Secondary,Employed,Tamil Nadu
+39,Female,33557.73,Secondary,Employed,Tamil Nadu
+54,Male,55884.42,Higher Secondary,Employed,Punjab
+41,Male,35.01,Higher Secondary,Homemaker,Gujarat
+21,Female,8244.59,Secondary,Employed,Tamil Nadu
+31,Female,24744.07,No Formal Education,Employed,Karnataka
+23,Female,0.0,Higher Secondary,Student,Kerala
+62,Female,23660.65,Graduate,Student,Gujarat
+22,Female,0.0,Graduate,Retired,Andhra Pradesh
+29,Female,27281.9,Graduate,Employed,Telangana
+53,Male,54500.41,Graduate,Employed,Tamil Nadu
+24,Male,4207.87,Graduate,Self-Employed,Gujarat
+28,Female,14851.17,Primary,Homemaker,Assam
+59,Male,62689.03,Graduate,Employed,Karnataka
+38,Female,36116.44,Higher Secondary,Employed,Gujarat
+38,Female,46191.26,Graduate,Employed,Tamil Nadu
+33,Male,19913.08,Primary,Employed,Delhi
+45,Female,27910.03,Postgraduate,Self-Employed,Uttar Pradesh
+52,Male,18500.5,No Formal Education,Retired,Maharashtra
+28,Female,15352.36,Higher Secondary,Employed,Assam
+47,Female,21802.45,Secondary,Self-Employed,Gujarat
+66,Other,89781.04,Graduate,Employed,Andhra Pradesh
+35,Male,11766.37,Higher Secondary,Employed,Uttar Pradesh
+18,Female,15282.36,Graduate,Self-Employed,Kerala
+33,Female,6435.96,Postgraduate,Homemaker,Rajasthan
+18,Female,7619.14,Secondary,Employed,Kerala
+54,Female,4895.49,Primary,Homemaker,Telangana
+50,Male,14714.47,Secondary,Student,Kerala
+64,Male,47745.19,Graduate,Retired,Maharashtra
+44,Male,4500.84,Higher Secondary,Student,Gujarat
+53,Female,0.0,Primary,Homemaker,Gujarat
+38,Female,10692.45,Higher Secondary,Employed,Odisha
+37,Female,8753.31,Postgraduate,Homemaker,Tamil Nadu
+36,Male,13628.07,Graduate,Employed,Maharashtra
+63,Male,36544.73,Postgraduate,Student,Kerala
+38,Female,21336.34,Secondary,Employed,Delhi
+29,Female,8422.6,No Formal Education,Student,Gujarat
+20,Female,0.0,Secondary,Employed,West Bengal
+52,Female,54425.36,Secondary,Employed,Delhi
+53,Male,51171.29,Graduate,Employed,West Bengal
+43,Female,36824.24,Graduate,Self-Employed,Maharashtra
+18,Female,12885.55,No Formal Education,Employed,Tamil Nadu
+69,Male,46773.14,Primary,Employed,Maharashtra
+34,Male,40385.43,Graduate,Employed,Rajasthan
+54,Male,35933.95,Graduate,Student,Karnataka
+55,Female,6842.87,Secondary,Student,Tamil Nadu
+51,Male,52255.31,Higher Secondary,Employed,Maharashtra
+22,Male,0.0,No Formal Education,Homemaker,West Bengal
+18,Female,0.0,Graduate,Student,Kerala
+18,Male,5713.41,Primary,Employed,Kerala
+48,Female,19449.25,Secondary,Self-Employed,Rajasthan
+41,Female,611.53,Secondary,Unemployed,Tamil Nadu
+21,Male,14544.87,Graduate,Homemaker,Uttar Pradesh
+28,Female,4044.46,Secondary,Employed,Odisha
+51,Male,33136.96,Primary,Self-Employed,Maharashtra
+50,Male,8231.58,Higher Secondary,Student,Punjab
+41,Male,32321.98,Postgraduate,Self-Employed,Tamil Nadu
+35,Male,9599.25,Secondary,Homemaker,Karnataka
+55,Female,44659.2,Higher Secondary,Employed,Maharashtra
+58,Female,43305.95,Secondary,Employed,Gujarat
+45,Female,44086.82,Graduate,Employed,West Bengal
+58,Male,23598.4,Graduate,Unemployed,Telangana
+48,Male,33185.18,Primary,Employed,Tamil Nadu
+22,Male,530.64,Higher Secondary,Employed,Karnataka
+57,Male,12499.22,Primary,Unemployed,Maharashtra
+22,Female,13233.49,Secondary,Unemployed,Maharashtra
+61,Male,51105.68,Secondary,Employed,Odisha
+27,Male,9715.17,Graduate,Homemaker,Telangana
+18,Male,6324.84,Secondary,Employed,Uttar Pradesh
+24,Male,0.0,No Formal Education,Homemaker,Telangana
+33,Male,41227.94,Graduate,Self-Employed,Karnataka
+33,Female,10373.91,Secondary,Employed,Tamil Nadu
+52,Male,15517.96,No Formal Education,Homemaker,Gujarat
+31,Female,16594.05,Graduate,Student,Karnataka
+32,Male,34520.18,Higher Secondary,Employed,Andhra Pradesh
+18,Male,2388.6,No Formal Education,Employed,Maharashtra
+22,Male,9683.14,Graduate,Homemaker,West Bengal
+70,Male,45133.09,Primary,Employed,Rajasthan
+34,Male,10229.87,Higher Secondary,Self-Employed,Andhra Pradesh
+48,Female,23865.3,Graduate,Retired,West Bengal
+30,Female,31133.93,Graduate,Employed,Karnataka
+18,Other,10488.57,Secondary,Unemployed,West Bengal
+19,Female,8252.13,Higher Secondary,Self-Employed,West Bengal
+34,Male,24139.02,Primary,Employed,Tamil Nadu
+26,Male,11794.44,Secondary,Self-Employed,Maharashtra
+27,Male,14965.12,Higher Secondary,Employed,Telangana
+24,Male,0.0,Graduate,Retired,Karnataka
+18,Male,15217.19,Graduate,Employed,Tamil Nadu
+40,Female,35721.64,Graduate,Employed,Odisha
+18,Male,0.0,Secondary,Unemployed,Kerala
+33,Female,31667.95,Graduate,Employed,Delhi
+18,Female,10455.53,Graduate,Employed,Maharashtra
+44,Female,6311.42,Graduate,Student,Gujarat
+30,Female,10219.12,Secondary,Employed,Maharashtra
+19,Female,0.0,Graduate,Employed,Gujarat
+53,Female,50162.16,Graduate,Employed,Andhra Pradesh
+23,Female,13636.31,Graduate,Employed,Odisha
+22,Female,12425.21,Postgraduate,Employed,Kerala
+40,Male,17561.49,Graduate,Self-Employed,Rajasthan
+19,Male,3703.41,Secondary,Homemaker,Gujarat
+30,Male,17555.61,Secondary,Employed,Tamil Nadu
+49,Female,54179.13,Secondary,Employed,Rajasthan
+39,Male,42715.99,Higher Secondary,Employed,Karnataka
+18,Female,0.0,Secondary,Retired,Tamil Nadu
+73,Female,37045.71,Secondary,Retired,Maharashtra
+60,Male,42208.65,Higher Secondary,Employed,Kerala
+24,Female,1948.94,No Formal Education,Retired,Maharashtra
+41,Male,19146.64,Higher Secondary,Employed,West Bengal
+39,Male,35446.07,Graduate,Employed,Kerala
+47,Female,47006.73,Graduate,Self-Employed,Karnataka
+54,Female,12272.06,Graduate,Unemployed,Delhi
+21,Male,4647.39,Primary,Student,Delhi
+37,Female,9876.5,Secondary,Retired,Delhi
+43,Male,24879.07,Secondary,Employed,Maharashtra
+53,Male,27828.11,Primary,Self-Employed,Maharashtra
+18,Female,0.0,Primary,Employed,Uttar Pradesh
+25,Female,880.86,Graduate,Employed,Tamil Nadu
+28,Female,14888.63,Graduate,Unemployed,Karnataka
+30,Female,12001.66,Higher Secondary,Employed,Uttar Pradesh
+23,Female,15541.1,Secondary,Employed,Gujarat
+18,Male,12632.05,Postgraduate,Employed,Andhra Pradesh
+35,Female,23716.33,Secondary,Self-Employed,Kerala
+19,Female,0.0,Higher Secondary,Employed,Rajasthan
+56,Male,3764.85,Secondary,Homemaker,Karnataka
+37,Female,23809.63,Higher Secondary,Self-Employed,Rajasthan
+38,Male,25331.36,Higher Secondary,Retired,Telangana
+31,Male,3587.11,Secondary,Employed,Karnataka
+24,Female,20565.7,Graduate,Self-Employed,Tamil Nadu
+28,Female,0.0,Secondary,Employed,Tamil Nadu
+43,Male,30127.74,Secondary,Self-Employed,Karnataka
+44,Female,39481.66,Graduate,Self-Employed,Rajasthan
+18,Female,21385.58,Higher Secondary,Employed,Tamil Nadu
+22,Female,2766.75,No Formal Education,Student,Maharashtra
+30,Female,18413.06,Graduate,Employed,Gujarat
+18,Other,4092.32,Graduate,Employed,Tamil Nadu
+66,Male,18045.67,Higher Secondary,Homemaker,Uttar Pradesh
+18,Female,7302.59,Graduate,Student,Tamil Nadu
+56,Female,63572.06,Secondary,Employed,Assam
+18,Male,10535.38,Secondary,Student,Uttar Pradesh
+23,Male,5462.8,Graduate,Homemaker,Kerala
+53,Female,48174.61,Postgraduate,Retired,Uttar Pradesh
+20,Female,12598.5,Secondary,Homemaker,Maharashtra
+50,Male,8136.28,Graduate,Unemployed,Uttar Pradesh
+70,Male,22942.92,Secondary,Student,Assam
+44,Male,39904.73,Secondary,Employed,Punjab
+29,Male,7992.01,Secondary,Student,Rajasthan
+34,Female,2516.96,Graduate,Homemaker,Kerala
+28,Male,5097.98,Secondary,Employed,Kerala
+27,Male,30027.46,Higher Secondary,Self-Employed,Uttar Pradesh
+42,Male,45385.78,Graduate,Retired,Karnataka
+18,Female,0.0,Graduate,Student,Karnataka
+26,Male,11036.4,Graduate,Employed,Punjab
+46,Female,0.0,No Formal Education,Unemployed,Odisha
+47,Male,50291.08,Graduate,Employed,Uttar Pradesh
+40,Male,34422.27,Graduate,Employed,Maharashtra
+50,Male,34462.4,Primary,Employed,Delhi
+27,Male,0.0,Secondary,Employed,West Bengal
+44,Male,0.0,Graduate,Student,Punjab
+18,Female,0.0,Primary,Homemaker,Telangana
+51,Female,33129.46,Higher Secondary,Self-Employed,Kerala
+25,Male,14043.59,Postgraduate,Self-Employed,Maharashtra
+47,Male,31925.05,Graduate,Employed,Karnataka
+18,Male,0.0,Higher Secondary,Employed,Tamil Nadu
+36,Female,3427.25,Secondary,Unemployed,Maharashtra
+52,Male,8052.79,Graduate,Unemployed,Assam
+49,Male,34246.02,Secondary,Employed,Punjab
+30,Female,23997.98,Graduate,Self-Employed,Gujarat
+26,Female,809.48,Graduate,Employed,Uttar Pradesh
+18,Female,0.0,Higher Secondary,Employed,Tamil Nadu
+34,Male,18873.52,Secondary,Employed,Andhra Pradesh
+43,Male,8575.49,Graduate,Unemployed,Rajasthan
+36,Male,16068.67,Graduate,Employed,Maharashtra
+30,Male,17912.68,Secondary,Employed,Karnataka
+20,Female,9578.87,Secondary,Employed,Gujarat
+81,Male,68212.47,Secondary,Self-Employed,Rajasthan
+51,Male,58388.82,Graduate,Employed,Karnataka
+25,Female,3309.52,Graduate,Unemployed,West Bengal
+18,Male,0.0,Secondary,Homemaker,Assam
+34,Female,18882.9,Higher Secondary,Unemployed,Andhra Pradesh
+19,Male,8814.65,Graduate,Employed,Uttar Pradesh
+51,Female,0.0,No Formal Education,Student,Punjab
+41,Female,25805.63,Secondary,Homemaker,Punjab
+41,Female,32060.74,Graduate,Employed,Kerala
+51,Female,56432.46,Higher Secondary,Employed,Kerala
+18,Female,11554.58,Primary,Employed,Tamil Nadu
+41,Male,14598.62,Secondary,Homemaker,Gujarat
+47,Female,32424.58,Secondary,Employed,Andhra Pradesh
+47,Male,28553.54,Secondary,Employed,Kerala
+49,Female,39568.64,Primary,Employed,Tamil Nadu
+45,Female,20915.5,Secondary,Employed,West Bengal
+43,Female,34397.11,Graduate,Self-Employed,Kerala
+27,Female,14359.73,Higher Secondary,Student,Rajasthan
+42,Female,48975.36,Graduate,Employed,Andhra Pradesh
+46,Female,55652.95,Graduate,Employed,Uttar Pradesh
+18,Male,9239.21,No Formal Education,Employed,Karnataka
+55,Male,58417.73,Higher Secondary,Employed,Karnataka
+18,Other,0.0,Higher Secondary,Employed,Uttar Pradesh
+29,Female,18808.22,No Formal Education,Employed,Maharashtra
+67,Male,0.0,Primary,Student,Punjab
+36,Female,18402.26,Secondary,Employed,West Bengal
+55,Female,63506.94,Postgraduate,Employed,Uttar Pradesh
+32,Female,13012.42,Graduate,Employed,Maharashtra
+54,Male,21427.1,Graduate,Homemaker,Punjab
+20,Female,0.0,Postgraduate,Student,Gujarat
+36,Male,22188.45,Higher Secondary,Self-Employed,Tamil Nadu
+67,Female,29914.83,Graduate,Unemployed,Gujarat
+19,Female,9298.46,Graduate,Employed,Delhi
+25,Male,2933.56,Higher Secondary,Unemployed,Maharashtra
+28,Female,9752.2,Primary,Employed,Tamil Nadu
+42,Male,18266.94,Secondary,Homemaker,West Bengal
+21,Female,8530.87,Graduate,Self-Employed,Maharashtra
+30,Male,11848.91,Higher Secondary,Employed,Karnataka
+61,Female,6346.28,Higher Secondary,Unemployed,Rajasthan
+35,Male,25412.61,Higher Secondary,Employed,Gujarat
+58,Female,33904.84,Higher Secondary,Homemaker,Assam
+31,Female,11187.34,Graduate,Unemployed,Kerala
+18,Male,6000.66,Higher Secondary,Unemployed,West Bengal
+28,Male,0.0,Primary,Student,Rajasthan
+24,Male,16114.69,Secondary,Self-Employed,Karnataka
+29,Female,11545.69,Postgraduate,Employed,Delhi
+28,Female,10318.73,Graduate,Employed,Maharashtra
+48,Male,29510.05,Higher Secondary,Self-Employed,Punjab
+50,Male,28239.89,Graduate,Employed,West Bengal
+54,Female,41813.43,Primary,Self-Employed,Gujarat
+57,Male,39857.58,Graduate,Retired,Karnataka
+50,Male,33651.72,Graduate,Unemployed,Maharashtra
+21,Female,8746.38,Primary,Homemaker,Assam
+36,Female,11239.48,No Formal Education,Student,Tamil Nadu
+18,Male,1115.13,Graduate,Homemaker,Karnataka
+25,Male,0.0,Secondary,Employed,Maharashtra
+51,Male,16593.14,Graduate,Unemployed,Punjab
+39,Male,12668.79,Higher Secondary,Unemployed,Kerala
+18,Female,0.0,Postgraduate,Student,Rajasthan
+36,Female,23194.8,Primary,Employed,Maharashtra
+44,Male,42981.07,Secondary,Employed,Uttar Pradesh
+34,Female,1037.2,Secondary,Employed,Tamil Nadu
+29,Female,25799.9,Graduate,Employed,Punjab
+58,Female,45709.35,Higher Secondary,Employed,Andhra Pradesh
+35,Male,0.0,Primary,Employed,Karnataka
+20,Male,8997.68,Postgraduate,Self-Employed,Uttar Pradesh
+33,Male,1771.23,Graduate,Student,Kerala
+41,Male,0.0,Primary,Unemployed,Kerala
+18,Female,12779.2,Graduate,Employed,Tamil Nadu
+44,Male,13258.06,Higher Secondary,Unemployed,Karnataka
+64,Male,73662.95,Higher Secondary,Employed,Andhra Pradesh
+48,Male,25682.77,Graduate,Retired,Tamil Nadu
+54,Male,0.0,Primary,Unemployed,Gujarat
+40,Other,39345.73,Graduate,Unemployed,Kerala
+43,Female,32293.04,Secondary,Employed,Delhi
+31,Male,19078.42,Postgraduate,Employed,Karnataka
+18,Female,8893.03,Secondary,Employed,Karnataka
+41,Female,41046.21,Secondary,Employed,Punjab
+57,Female,3365.11,Secondary,Homemaker,Karnataka
+18,Male,508.89,Secondary,Student,Gujarat
+29,Male,24636.18,Higher Secondary,Employed,Tamil Nadu
+21,Female,0.0,Higher Secondary,Employed,Karnataka
+42,Male,37047.22,No Formal Education,Employed,Delhi
+72,Female,86403.9,Higher Secondary,Employed,Kerala
+80,Male,24437.14,Graduate,Student,Andhra Pradesh
+45,Male,20808.81,Postgraduate,Unemployed,Punjab
+28,Female,23103.7,Secondary,Employed,Gujarat
+27,Female,24527.63,Postgraduate,Homemaker,Andhra Pradesh
+23,Female,0.0,Primary,Employed,Delhi
+22,Female,3313.56,Graduate,Employed,Maharashtra
+50,Male,54086.31,Postgraduate,Employed,Kerala
+33,Female,17174.59,Secondary,Self-Employed,Andhra Pradesh
+24,Female,2318.19,Graduate,Employed,Uttar Pradesh
+52,Female,30548.87,Graduate,Student,Kerala
+27,Male,11122.27,Secondary,Employed,Rajasthan
+45,Female,16008.3,Primary,Self-Employed,Telangana
+30,Male,0.0,Graduate,Unemployed,Maharashtra
+47,Female,47323.04,Graduate,Employed,Telangana
+34,Male,21778.81,Primary,Employed,Rajasthan
+49,Female,32964.26,Secondary,Employed,Gujarat
+53,Female,23819.58,Higher Secondary,Student,Maharashtra
+49,Female,26394.93,No Formal Education,Employed,Kerala
+76,Male,11301.74,No Formal Education,Student,Kerala
+39,Male,30755.37,Secondary,Homemaker,Maharashtra
+43,Female,0.0,Higher Secondary,Student,West Bengal
+18,Male,11887.45,Higher Secondary,Employed,Assam
+37,Female,29655.44,Postgraduate,Employed,Karnataka
+18,Male,10159.02,Higher Secondary,Self-Employed,Andhra Pradesh
+34,Male,19579.15,Primary,Employed,West Bengal
+42,Male,23314.93,Secondary,Self-Employed,Uttar Pradesh
+18,Male,7818.15,No Formal Education,Homemaker,Andhra Pradesh
+24,Female,19129.4,Postgraduate,Employed,Rajasthan
+21,Male,0.0,Graduate,Homemaker,Punjab
+18,Female,2920.34,Postgraduate,Self-Employed,Maharashtra
+60,Female,61937.3,Secondary,Employed,Delhi
+39,Female,34771.31,Graduate,Employed,Karnataka
+39,Female,29262.0,Postgraduate,Employed,Maharashtra
+24,Female,0.0,Primary,Employed,Telangana
+18,Male,13370.71,Higher Secondary,Unemployed,Odisha
+18,Male,3817.24,Secondary,Unemployed,Uttar Pradesh
+33,Female,14318.0,Graduate,Unemployed,Maharashtra
+25,Male,0.0,No Formal Education,Employed,Delhi
+55,Female,32024.8,Secondary,Employed,Delhi
+56,Female,0.0,Graduate,Homemaker,Gujarat
+37,Male,21406.28,Higher Secondary,Employed,Rajasthan
+36,Female,25998.56,Secondary,Employed,Punjab
+18,Female,10559.3,Secondary,Employed,Karnataka
+49,Male,28855.99,Secondary,Retired,Maharashtra
+31,Female,0.0,Secondary,Student,Uttar Pradesh
+43,Male,21727.1,Graduate,Unemployed,West Bengal
+18,Female,0.0,Postgraduate,Student,Punjab
+56,Female,43733.31,Secondary,Employed,Delhi
+41,Male,4995.35,Graduate,Unemployed,Uttar Pradesh
+34,Male,0.0,Higher Secondary,Unemployed,Andhra Pradesh
+50,Female,43988.64,Primary,Employed,Kerala
+20,Male,0.0,Secondary,Student,Tamil Nadu
+18,Male,0.0,Postgraduate,Unemployed,Karnataka
+49,Female,39197.44,Primary,Employed,Rajasthan
+51,Female,23330.51,Graduate,Student,Maharashtra
+38,Male,0.0,Secondary,Unemployed,Tamil Nadu
+34,Male,7776.41,Secondary,Homemaker,Gujarat
+29,Female,24029.07,Higher Secondary,Employed,Andhra Pradesh
+34,Other,6127.74,Primary,Employed,Uttar Pradesh
+67,Female,86989.68,Graduate,Employed,Rajasthan
+23,Male,0.0,Higher Secondary,Unemployed,Uttar Pradesh
+26,Male,12140.01,Graduate,Homemaker,West Bengal
+18,Male,6602.56,Higher Secondary,Student,Kerala
+25,Female,11012.86,Graduate,Retired,Uttar Pradesh
+45,Female,27189.48,Graduate,Employed,Andhra Pradesh
+47,Male,38474.25,Secondary,Employed,Tamil Nadu
+39,Male,25670.0,Higher Secondary,Employed,Kerala
+28,Female,18840.01,Secondary,Employed,West Bengal
+66,Male,32495.83,Higher Secondary,Homemaker,Assam
+18,Male,5056.32,Secondary,Self-Employed,Maharashtra
+47,Female,18996.74,Higher Secondary,Self-Employed,Maharashtra
+39,Male,17393.14,Graduate,Employed,West Bengal
+18,Male,7546.97,Graduate,Student,Maharashtra
+48,Female,1845.3,Graduate,Unemployed,Odisha
+18,Female,17418.85,Higher Secondary,Employed,Maharashtra
+37,Female,5544.59,Secondary,Employed,Karnataka
+32,Male,24579.75,Graduate,Employed,Odisha
+55,Female,38556.32,Secondary,Employed,Kerala
+44,Female,35257.53,Secondary,Employed,Telangana
+38,Male,26281.64,Postgraduate,Student,Kerala
+29,Female,19595.98,Higher Secondary,Employed,Uttar Pradesh
+42,Male,27702.2,Secondary,Employed,Odisha
+60,Female,44490.37,Secondary,Employed,Karnataka
+48,Female,28876.9,No Formal Education,Employed,Uttar Pradesh
+57,Male,13389.49,Secondary,Homemaker,Punjab
+18,Male,0.0,Primary,Employed,Uttar Pradesh
+18,Female,6622.9,Higher Secondary,Student,Tamil Nadu
+37,Female,31356.54,Postgraduate,Employed,Rajasthan
+18,Female,2942.87,Higher Secondary,Unemployed,Maharashtra
+32,Male,14112.71,Postgraduate,Employed,Kerala
+48,Female,34312.98,Secondary,Employed,Rajasthan
+47,Female,10864.53,Graduate,Student,Odisha
+53,Male,48191.55,Graduate,Employed,Karnataka
+51,Female,45268.59,Secondary,Self-Employed,Karnataka
+18,Female,10230.92,Secondary,Employed,Tamil Nadu
+61,Male,31541.16,Secondary,Retired,Tamil Nadu
+27,Female,0.0,Secondary,Retired,Rajasthan
+26,Male,0.0,Secondary,Employed,Punjab
+18,Male,129.93,Higher Secondary,Student,Tamil Nadu
+54,Male,5189.76,Higher Secondary,Unemployed,Tamil Nadu
+44,Female,36942.24,Graduate,Employed,Karnataka
+60,Female,2696.95,No Formal Education,Homemaker,Rajasthan
+30,Female,19325.03,Secondary,Self-Employed,Tamil Nadu
+63,Male,75724.86,Graduate,Employed,Uttar Pradesh
+26,Female,14024.96,Primary,Self-Employed,Uttar Pradesh
+32,Female,1315.55,Graduate,Unemployed,Punjab
+36,Male,13990.05,Secondary,Self-Employed,Maharashtra
+23,Female,0.0,No Formal Education,Retired,Telangana
+35,Male,18234.83,Secondary,Employed,West Bengal
+22,Male,14343.75,Higher Secondary,Retired,Rajasthan
+30,Female,23427.9,Secondary,Employed,Andhra Pradesh
+37,Male,19281.3,Graduate,Employed,Uttar Pradesh
+34,Female,17099.82,No Formal Education,Self-Employed,Gujarat
+69,Female,46551.68,Higher Secondary,Retired,Gujarat
+62,Female,10630.31,Graduate,Student,Maharashtra
+32,Male,113.96,Secondary,Homemaker,Uttar Pradesh
+50,Male,42312.58,Secondary,Employed,Maharashtra
+55,Male,15243.54,Graduate,Unemployed,Rajasthan
+23,Male,0.0,No Formal Education,Unemployed,Delhi
+23,Female,2500.92,No Formal Education,Employed,Punjab
+18,Male,0.0,Graduate,Unemployed,Tamil Nadu
+47,Female,16583.27,Secondary,Self-Employed,Karnataka
+63,Male,62394.79,Higher Secondary,Employed,Maharashtra
+48,Male,39947.99,Graduate,Employed,Uttar Pradesh
+23,Female,0.0,Secondary,Employed,Kerala
+55,Male,51475.03,Graduate,Employed,Kerala
+40,Other,27830.35,Higher Secondary,Employed,West Bengal
+18,Female,2477.96,Secondary,Employed,Telangana
+43,Male,41354.32,Secondary,Employed,Rajasthan
+69,Male,12807.55,Secondary,Homemaker,West Bengal
+53,Female,10516.74,Graduate,Homemaker,Maharashtra
+34,Female,18547.78,Postgraduate,Self-Employed,Maharashtra
+42,Female,0.0,Secondary,Retired,Odisha
+35,Female,12720.09,Secondary,Employed,Telangana
+28,Female,18806.03,Secondary,Self-Employed,Maharashtra
+49,Male,46803.36,Graduate,Employed,Kerala
+46,Other,3354.04,Secondary,Unemployed,Rajasthan
+29,Male,22856.91,Secondary,Employed,Kerala
+62,Female,5705.78,Secondary,Student,Punjab
+30,Male,12144.93,Secondary,Student,Tamil Nadu
+23,Male,20465.42,Higher Secondary,Employed,Tamil Nadu
+18,Female,16223.5,Graduate,Self-Employed,Telangana
+49,Female,10997.4,Higher Secondary,Homemaker,Rajasthan
+58,Male,31228.02,Higher Secondary,Self-Employed,Rajasthan
+31,Female,3109.69,Graduate,Student,West Bengal
+33,Female,6566.2,Postgraduate,Student,Gujarat
+50,Female,2843.05,Secondary,Unemployed,Maharashtra
+36,Male,24959.47,Secondary,Employed,Gujarat
+30,Male,0.0,Primary,Retired,Delhi
+32,Male,4080.19,Secondary,Employed,Kerala
+25,Male,1022.51,Higher Secondary,Employed,Karnataka
+35,Female,0.0,Higher Secondary,Unemployed,Kerala
+47,Other,52011.1,Higher Secondary,Employed,Uttar Pradesh
+47,Male,30066.87,Secondary,Employed,Delhi
+34,Male,0.0,Secondary,Student,Telangana
+18,Female,10707.16,No Formal Education,Self-Employed,Maharashtra
+36,Male,27035.59,Higher Secondary,Employed,Kerala
+54,Male,28517.98,Secondary,Employed,Andhra Pradesh
+73,Male,45320.9,Higher Secondary,Retired,Rajasthan
+43,Female,30214.08,Secondary,Employed,Punjab
+40,Male,11896.33,Secondary,Retired,Maharashtra
+18,Female,15076.53,Secondary,Employed,Delhi
+18,Male,0.0,Primary,Student,West Bengal
+34,Female,26335.43,Graduate,Employed,Delhi
+35,Female,14894.69,Primary,Employed,Assam
+24,Female,4113.15,Secondary,Employed,Gujarat
+43,Female,16071.18,Graduate,Student,Assam
+21,Male,3337.32,Secondary,Unemployed,Uttar Pradesh
+20,Male,0.0,No Formal Education,Employed,Maharashtra
+39,Male,0.0,Primary,Student,Gujarat
+28,Male,4832.78,Graduate,Student,Karnataka
+25,Female,7199.63,No Formal Education,Homemaker,Punjab
+39,Male,25541.43,Secondary,Self-Employed,Tamil Nadu
+26,Male,11127.97,Secondary,Employed,Tamil Nadu
+19,Female,0.0,Higher Secondary,Student,Gujarat
+18,Female,0.0,Secondary,Student,Uttar Pradesh
+41,Male,24045.59,Graduate,Employed,Uttar Pradesh
+21,Male,3331.03,Postgraduate,Employed,Kerala
+32,Female,13998.38,Graduate,Homemaker,Tamil Nadu
+18,Male,431.78,Secondary,Employed,Punjab
+30,Male,4100.35,Primary,Employed,Andhra Pradesh
+38,Male,17968.07,Secondary,Employed,Punjab
+28,Male,20887.71,Higher Secondary,Self-Employed,Uttar Pradesh
+43,Male,32955.13,Graduate,Retired,Odisha
+23,Male,0.0,Higher Secondary,Student,Uttar Pradesh
+30,Male,15441.4,Postgraduate,Employed,Karnataka
+48,Male,36463.23,Higher Secondary,Employed,Uttar Pradesh
+46,Male,28688.72,No Formal Education,Employed,Karnataka
+18,Male,0.0,Graduate,Employed,Tamil Nadu
+52,Female,3237.7,No Formal Education,Homemaker,Assam
+65,Male,45877.48,Higher Secondary,Employed,Andhra Pradesh
+44,Male,28617.11,Secondary,Employed,Delhi
+26,Female,0.0,Higher Secondary,Self-Employed,Maharashtra
+44,Female,6389.64,Secondary,Unemployed,West Bengal
+52,Female,12503.32,Primary,Unemployed,Odisha
+21,Male,16735.22,Graduate,Employed,Rajasthan
+18,Female,15394.12,Higher Secondary,Student,Uttar Pradesh
+18,Female,10349.39,Secondary,Self-Employed,Rajasthan
+37,Female,0.0,Graduate,Student,Telangana
+35,Female,30985.48,Higher Secondary,Employed,Telangana
+18,Female,11222.85,Higher Secondary,Employed,Rajasthan
+27,Male,14045.63,Higher Secondary,Employed,Assam
+40,Female,15403.67,No Formal Education,Employed,Gujarat
+38,Female,14633.31,Higher Secondary,Employed,Uttar Pradesh
+42,Female,48594.11,Graduate,Self-Employed,Maharashtra
+50,Female,32901.6,Secondary,Self-Employed,Delhi
+30,Female,0.0,Graduate,Unemployed,Tamil Nadu
+39,Male,0.0,Higher Secondary,Student,Delhi
+38,Female,19735.4,Graduate,Self-Employed,Punjab
+43,Male,32570.99,Postgraduate,Employed,Uttar Pradesh
+18,Female,34023.75,Graduate,Employed,Tamil Nadu
+23,Male,11123.77,Primary,Student,Punjab
+54,Female,37209.89,Higher Secondary,Employed,Karnataka
+43,Male,33749.79,Postgraduate,Retired,Karnataka
+18,Female,0.0,Secondary,Retired,Delhi
+24,Male,0.0,Primary,Employed,Andhra Pradesh
+30,Male,1089.19,Graduate,Unemployed,Tamil Nadu
+28,Male,10239.77,Postgraduate,Homemaker,Odisha
+44,Male,26084.25,Secondary,Self-Employed,Maharashtra
+58,Female,14661.95,Higher Secondary,Unemployed,Karnataka
+35,Male,15274.04,Higher Secondary,Self-Employed,Tamil Nadu
+49,Female,50755.75,Postgraduate,Self-Employed,Andhra Pradesh
+31,Female,24225.72,Higher Secondary,Employed,Uttar Pradesh
+37,Male,13135.4,Higher Secondary,Employed,West Bengal
+41,Female,0.0,Primary,Student,Tamil Nadu
+44,Male,0.0,Secondary,Unemployed,Karnataka
+44,Female,22569.17,Primary,Self-Employed,Tamil Nadu
+42,Female,19945.07,Secondary,Employed,Telangana
+52,Male,48997.72,Secondary,Employed,Karnataka
+62,Female,47015.83,Primary,Employed,Maharashtra
+33,Female,12603.65,Secondary,Employed,Rajasthan
+45,Female,31151.39,No Formal Education,Employed,Maharashtra
+34,Male,10861.9,Graduate,Unemployed,Delhi
+33,Male,20990.42,Primary,Self-Employed,Assam
+56,Male,58175.59,Primary,Employed,Delhi
+42,Male,0.0,Graduate,Student,West Bengal
+25,Male,0.0,Graduate,Student,Delhi
+42,Male,27584.65,Higher Secondary,Employed,Gujarat
+18,Male,0.0,Secondary,Employed,Odisha
+35,Female,5547.79,Higher Secondary,Unemployed,Maharashtra
+31,Female,6678.99,No Formal Education,Employed,Delhi
+51,Male,50078.42,Higher Secondary,Employed,Maharashtra
+27,Male,4648.28,Graduate,Employed,Odisha
+49,Female,0.0,Secondary,Unemployed,Maharashtra
+46,Male,53532.05,Graduate,Employed,Uttar Pradesh
+77,Female,81906.02,Postgraduate,Employed,Kerala
+50,Female,12427.72,Secondary,Student,Karnataka
+31,Male,15108.06,Graduate,Self-Employed,Odisha
+20,Female,15255.34,No Formal Education,Employed,Kerala
+33,Male,24890.3,Graduate,Self-Employed,Rajasthan
+18,Female,0.0,Primary,Retired,Maharashtra
+29,Male,17218.97,Graduate,Self-Employed,Gujarat
+18,Female,0.0,Secondary,Employed,Gujarat
+53,Female,34124.04,Secondary,Employed,Gujarat
+53,Male,34679.41,Graduate,Self-Employed,Karnataka
+42,Female,51235.1,Postgraduate,Employed,West Bengal
+25,Female,17706.89,Postgraduate,Employed,West Bengal
+34,Female,15817.71,Secondary,Employed,Tamil Nadu
+25,Male,25186.81,Graduate,Employed,Kerala
+26,Male,1591.93,Primary,Employed,Karnataka
+55,Male,36650.22,Secondary,Employed,Kerala
+18,Female,0.0,Graduate,Student,Maharashtra
+45,Female,5656.86,Graduate,Unemployed,Punjab
+20,Male,0.0,Secondary,Student,Rajasthan
+46,Male,23994.56,Higher Secondary,Employed,Kerala
+36,Female,10082.65,Primary,Employed,Karnataka
+18,Other,12231.79,Higher Secondary,Student,Gujarat
+21,Male,15779.36,Graduate,Employed,West Bengal
+61,Male,52430.75,Secondary,Self-Employed,Rajasthan
+72,Male,70781.37,Higher Secondary,Self-Employed,Kerala
+33,Female,10044.05,Primary,Retired,Uttar Pradesh
+35,Female,0.0,Higher Secondary,Homemaker,Andhra Pradesh
+27,Male,0.0,Higher Secondary,Student,Uttar Pradesh
+18,Male,12.68,Secondary,Unemployed,Uttar Pradesh
+18,Male,0.0,Graduate,Employed,Kerala
+40,Female,19916.3,Secondary,Self-Employed,Kerala
+32,Male,18391.22,Secondary,Employed,Andhra Pradesh
+18,Male,4818.63,Graduate,Unemployed,West Bengal
+46,Male,28914.34,Graduate,Retired,Gujarat
+35,Male,27141.72,Graduate,Retired,Delhi
+66,Male,61604.22,Secondary,Employed,West Bengal
+75,Male,10952.3,Secondary,Student,West Bengal
+36,Male,24158.86,Graduate,Employed,Kerala
+20,Female,11848.79,Primary,Student,Uttar Pradesh
+53,Female,43944.08,Higher Secondary,Employed,Rajasthan
+30,Female,25363.19,Graduate,Employed,Kerala
+34,Female,19406.47,Graduate,Homemaker,Gujarat
+22,Male,26603.81,Graduate,Employed,Telangana
+47,Male,38909.39,Graduate,Employed,Tamil Nadu
+56,Female,50143.12,Secondary,Employed,Andhra Pradesh
+32,Male,18615.42,Higher Secondary,Employed,Telangana
+22,Male,0.0,Graduate,Unemployed,Karnataka
+41,Male,23081.68,Secondary,Employed,Uttar Pradesh
+27,Male,22153.47,Secondary,Employed,Tamil Nadu
+49,Male,48283.06,Graduate,Self-Employed,Gujarat
+58,Other,24200.97,Graduate,Student,Maharashtra
+31,Male,9756.67,No Formal Education,Homemaker,Andhra Pradesh
+61,Female,51423.42,Secondary,Employed,Tamil Nadu
+52,Male,9635.61,Postgraduate,Unemployed,Odisha
+18,Male,0.0,Graduate,Unemployed,Tamil Nadu
+55,Female,77348.07,Postgraduate,Employed,Tamil Nadu
+18,Male,14708.54,Higher Secondary,Employed,Maharashtra
+18,Male,0.0,Graduate,Student,West Bengal
+66,Female,39128.61,Higher Secondary,Self-Employed,Maharashtra
+44,Male,1613.59,Higher Secondary,Student,Delhi
+55,Female,11424.02,Graduate,Student,Maharashtra
+39,Female,35430.34,Graduate,Employed,Uttar Pradesh
+45,Female,9461.35,Graduate,Unemployed,Karnataka
+55,Male,34980.39,Higher Secondary,Employed,Maharashtra
+39,Female,24786.35,Graduate,Employed,Karnataka
+54,Male,80181.94,Postgraduate,Employed,Gujarat
+30,Female,27845.4,Postgraduate,Employed,Gujarat
+50,Female,0.0,Primary,Unemployed,Telangana
+26,Male,2537.41,Higher Secondary,Retired,Uttar Pradesh
+19,Male,3505.72,Higher Secondary,Employed,Gujarat
+36,Male,618.25,Secondary,Employed,Odisha
+21,Female,5711.99,Primary,Employed,Uttar Pradesh
+21,Male,5988.48,Graduate,Retired,Maharashtra
+29,Male,16976.44,Higher Secondary,Homemaker,Tamil Nadu
+45,Male,40081.6,Postgraduate,Employed,Tamil Nadu
+20,Male,5684.75,Postgraduate,Self-Employed,Rajasthan
+20,Male,0.0,No Formal Education,Unemployed,Andhra Pradesh
+21,Female,13437.36,Primary,Homemaker,Tamil Nadu
+38,Male,21844.01,Higher Secondary,Self-Employed,West Bengal
+25,Male,1108.75,Higher Secondary,Employed,West Bengal
+25,Female,19177.45,Higher Secondary,Employed,Andhra Pradesh
+38,Female,26492.7,Graduate,Employed,Tamil Nadu
+47,Female,44315.33,Higher Secondary,Employed,Kerala
+42,Female,17423.2,Higher Secondary,Self-Employed,Maharashtra
+28,Female,9309.04,Secondary,Self-Employed,Delhi
+22,Female,7292.77,Graduate,Homemaker,Karnataka
+49,Male,21709.38,Secondary,Homemaker,Rajasthan
+30,Male,0.0,No Formal Education,Homemaker,Odisha
+42,Male,2523.14,Graduate,Unemployed,Tamil Nadu
+40,Female,36608.72,Postgraduate,Unemployed,Kerala
+27,Male,18573.38,Higher Secondary,Self-Employed,Assam
+54,Male,0.0,Primary,Student,Punjab
+44,Female,30743.88,Graduate,Employed,Uttar Pradesh
+50,Male,39925.56,Secondary,Employed,Telangana
+42,Male,45588.62,Graduate,Employed,Maharashtra
+43,Female,42889.78,Graduate,Employed,Maharashtra
+35,Female,20288.04,Higher Secondary,Employed,Maharashtra
+42,Female,16403.3,Graduate,Retired,Maharashtra
+19,Female,0.0,Higher Secondary,Self-Employed,Karnataka
+34,Female,6066.11,Primary,Homemaker,Andhra Pradesh
+23,Female,0.0,Postgraduate,Unemployed,Uttar Pradesh
+38,Male,10420.29,Higher Secondary,Student,Telangana
+50,Female,25325.73,Higher Secondary,Homemaker,Karnataka
+39,Female,3151.18,Postgraduate,Student,Kerala
+23,Male,2937.88,Higher Secondary,Homemaker,West Bengal
+21,Female,3214.41,No Formal Education,Homemaker,Uttar Pradesh
+44,Male,16262.23,Higher Secondary,Student,West Bengal
+32,Female,5621.68,Secondary,Employed,Maharashtra
+23,Female,20278.32,Graduate,Self-Employed,Telangana
+35,Female,34712.31,Secondary,Employed,Uttar Pradesh
+26,Male,8196.09,Graduate,Employed,West Bengal
+31,Female,0.0,Higher Secondary,Unemployed,Kerala
+18,Male,6650.64,Graduate,Employed,Karnataka
+29,Male,16955.89,Graduate,Employed,West Bengal
+22,Female,450.18,No Formal Education,Student,Gujarat
+62,Male,76501.76,Higher Secondary,Employed,Uttar Pradesh
+22,Other,13472.98,Secondary,Employed,Uttar Pradesh
+28,Male,7044.26,Secondary,Employed,Tamil Nadu
+40,Male,28215.94,Secondary,Employed,West Bengal
+35,Male,2345.77,Secondary,Employed,Rajasthan
+39,Female,20723.82,Secondary,Employed,Kerala
+31,Male,0.0,Secondary,Employed,Delhi
+37,Male,17386.07,Secondary,Employed,Tamil Nadu
+31,Male,14920.04,Graduate,Employed,Tamil Nadu
+68,Female,58687.32,Higher Secondary,Retired,Tamil Nadu
+21,Female,9498.62,Graduate,Employed,Kerala
+57,Male,15449.18,Postgraduate,Student,Uttar Pradesh
+40,Female,10975.54,Higher Secondary,Unemployed,Karnataka
+35,Male,0.0,Graduate,Homemaker,Tamil Nadu
+24,Male,15544.16,Graduate,Employed,West Bengal
+29,Male,26113.17,Graduate,Employed,Andhra Pradesh
+37,Female,24781.87,Primary,Self-Employed,Uttar Pradesh
+40,Female,18764.67,Postgraduate,Student,Kerala
+52,Male,33631.82,Postgraduate,Unemployed,Delhi
+35,Male,8929.65,Secondary,Retired,West Bengal
+22,Female,0.0,No Formal Education,Employed,Tamil Nadu
+40,Male,23092.54,Secondary,Self-Employed,West Bengal
+28,Female,5508.48,Secondary,Self-Employed,Gujarat
+18,Male,9284.5,Higher Secondary,Retired,Tamil Nadu
+50,Female,41212.16,Graduate,Employed,Rajasthan
+18,Female,18224.11,Secondary,Employed,Punjab
+28,Male,24841.8,Graduate,Employed,Maharashtra
+18,Male,16239.99,No Formal Education,Employed,Kerala
+25,Male,3926.21,Graduate,Homemaker,Uttar Pradesh
+33,Male,1222.53,Postgraduate,Homemaker,Kerala
+20,Male,0.0,Secondary,Student,Uttar Pradesh
+18,Male,11233.27,Graduate,Employed,Andhra Pradesh
+27,Male,7165.29,Primary,Employed,Andhra Pradesh
+32,Female,224.12,Higher Secondary,Unemployed,Maharashtra
+28,Male,0.0,Postgraduate,Unemployed,Kerala
+18,Female,23959.39,Postgraduate,Employed,Assam
+18,Female,299.47,Postgraduate,Employed,Assam
+52,Female,43609.96,Postgraduate,Retired,Karnataka
+51,Female,4597.23,Secondary,Unemployed,Tamil Nadu
+38,Male,38545.11,Postgraduate,Employed,Tamil Nadu
+24,Female,8179.74,Graduate,Homemaker,Uttar Pradesh
+79,Male,62889.44,Graduate,Self-Employed,Gujarat
+27,Female,9389.29,Higher Secondary,Employed,Uttar Pradesh
+47,Female,7733.45,Higher Secondary,Retired,Kerala
+60,Female,32639.76,Primary,Employed,Telangana
+23,Male,71.6,Graduate,Self-Employed,Maharashtra
+18,Female,13866.95,Secondary,Retired,Karnataka
+35,Female,21445.37,No Formal Education,Employed,Andhra Pradesh
+44,Female,13790.22,Secondary,Employed,Kerala
+36,Female,0.0,Primary,Student,Karnataka
+56,Male,43015.0,Secondary,Self-Employed,West Bengal
+18,Female,0.0,No Formal Education,Homemaker,Assam
+71,Male,43504.87,Primary,Employed,Delhi
+34,Female,8825.95,Secondary,Employed,Maharashtra
+49,Male,28850.12,Secondary,Employed,Tamil Nadu
+39,Male,36065.11,Graduate,Employed,Kerala
+30,Male,16335.04,Graduate,Self-Employed,Karnataka
+25,Male,4824.79,Postgraduate,Student,West Bengal
+58,Male,65867.89,Postgraduate,Self-Employed,Punjab
+70,Female,60732.97,Primary,Employed,Karnataka
+18,Female,0.0,Graduate,Employed,Kerala
+43,Male,33728.47,Secondary,Self-Employed,Maharashtra
+47,Male,3380.59,Primary,Student,Rajasthan
+58,Other,25616.99,Secondary,Employed,West Bengal
+41,Female,28434.93,Postgraduate,Self-Employed,Telangana
+38,Female,16061.79,Higher Secondary,Employed,Rajasthan
+40,Male,26158.58,Graduate,Employed,Odisha
+24,Male,8533.6,Secondary,Employed,Delhi
+36,Male,30744.85,Higher Secondary,Self-Employed,Gujarat
+37,Female,14353.64,Primary,Retired,Gujarat
+30,Male,10269.45,Primary,Employed,Delhi
+50,Male,52816.64,Graduate,Employed,Tamil Nadu
+29,Female,8374.11,Graduate,Unemployed,Gujarat
+37,Male,19615.01,Secondary,Employed,Uttar Pradesh
+72,Male,16312.35,Higher Secondary,Homemaker,Tamil Nadu
+40,Male,34025.13,Secondary,Self-Employed,Tamil Nadu
+42,Female,48531.79,Graduate,Self-Employed,Gujarat
+22,Female,8947.98,Postgraduate,Employed,Andhra Pradesh
+46,Female,18048.8,Graduate,Unemployed,Karnataka
+33,Female,17076.68,Higher Secondary,Employed,Delhi
+72,Other,44709.49,Higher Secondary,Retired,Tamil Nadu
+47,Female,28318.34,Secondary,Employed,Kerala
+67,Male,0.0,Primary,Homemaker,Uttar Pradesh
+40,Male,40855.73,Graduate,Employed,Uttar Pradesh
+29,Male,1143.64,Primary,Unemployed,Uttar Pradesh
+30,Male,13348.68,Secondary,Employed,Tamil Nadu
+49,Female,35139.01,Primary,Self-Employed,Andhra Pradesh
+18,Male,11128.86,Primary,Employed,Odisha
+51,Female,44000.04,Graduate,Self-Employed,Karnataka
+39,Female,12966.66,Higher Secondary,Employed,Rajasthan
+35,Female,30049.76,Higher Secondary,Employed,West Bengal
+18,Other,9955.96,Secondary,Employed,Rajasthan
+53,Female,57049.87,Graduate,Employed,Uttar Pradesh
+26,Female,0.0,Secondary,Employed,Assam
+58,Female,37521.57,Graduate,Retired,Kerala
+36,Female,20582.68,Graduate,Student,Uttar Pradesh
+36,Female,39598.64,Graduate,Employed,West Bengal
+27,Male,10209.86,Primary,Homemaker,Tamil Nadu
+21,Female,11770.65,Secondary,Employed,Andhra Pradesh
+27,Female,13045.84,Graduate,Self-Employed,Tamil Nadu
+32,Male,15589.79,Graduate,Self-Employed,Delhi
+21,Male,1949.17,Primary,Employed,Kerala
+54,Male,10300.82,Graduate,Student,Kerala
+30,Female,11549.72,Secondary,Employed,Tamil Nadu
+24,Male,10202.08,No Formal Education,Self-Employed,Karnataka
+55,Male,27113.5,Secondary,Retired,Telangana
+48,Male,44442.19,Graduate,Employed,Gujarat
+34,Male,0.0,Secondary,Student,West Bengal
+44,Female,26308.77,Postgraduate,Student,Gujarat
+63,Male,73176.33,Postgraduate,Self-Employed,Rajasthan
+36,Female,0.0,Primary,Student,Tamil Nadu
+18,Other,10003.26,Higher Secondary,Self-Employed,Maharashtra
+54,Female,52470.94,Graduate,Employed,Andhra Pradesh
+42,Female,26272.13,Secondary,Retired,Kerala
+45,Male,25370.75,Primary,Employed,Maharashtra
+37,Female,21732.29,Graduate,Retired,Karnataka
+44,Female,22031.99,Higher Secondary,Employed,Telangana
+45,Female,5184.92,Graduate,Student,Tamil Nadu
+36,Female,14188.04,Primary,Employed,Gujarat
+40,Male,19120.84,Higher Secondary,Self-Employed,Kerala
+38,Female,27190.25,Secondary,Self-Employed,Uttar Pradesh
+63,Female,81736.24,Postgraduate,Employed,Andhra Pradesh
+42,Other,45706.61,Postgraduate,Employed,Gujarat
+31,Female,7285.91,Higher Secondary,Student,Andhra Pradesh
+57,Male,60654.59,Postgraduate,Employed,Punjab
+18,Female,7671.29,Postgraduate,Retired,Kerala
+39,Female,8950.17,No Formal Education,Employed,West Bengal
+46,Female,24853.07,Graduate,Employed,Punjab
+42,Male,27459.61,Higher Secondary,Employed,West Bengal
+60,Female,50366.41,Higher Secondary,Employed,Karnataka
+18,Male,6641.0,Secondary,Homemaker,Maharashtra
+36,Male,14352.15,Secondary,Self-Employed,Delhi
+24,Female,10348.07,Postgraduate,Homemaker,Rajasthan
+18,Female,17470.11,Graduate,Employed,Tamil Nadu
+25,Male,0.0,No Formal Education,Student,Delhi
+25,Male,0.0,Higher Secondary,Retired,Gujarat
+45,Male,9576.7,Higher Secondary,Unemployed,Rajasthan
+47,Female,4118.41,Primary,Unemployed,Telangana
+43,Male,9111.45,Higher Secondary,Homemaker,West Bengal
+57,Male,59123.67,Graduate,Employed,West Bengal
+26,Female,6410.85,Secondary,Self-Employed,Uttar Pradesh
+30,Male,14331.1,Postgraduate,Homemaker,Karnataka
+18,Male,5829.23,Higher Secondary,Homemaker,Telangana
+47,Male,36785.76,Higher Secondary,Self-Employed,Rajasthan
+38,Female,12426.41,Secondary,Employed,Gujarat
+37,Female,5332.18,Secondary,Unemployed,Kerala
+39,Male,27208.64,Graduate,Employed,Maharashtra
+43,Female,34681.32,Graduate,Employed,Maharashtra
+33,Female,4971.43,Higher Secondary,Student,Kerala
+29,Female,0.0,Graduate,Unemployed,West Bengal
+63,Female,43295.95,Secondary,Employed,Punjab
+18,Male,9101.1,Higher Secondary,Employed,Uttar Pradesh
+26,Female,2861.3,Higher Secondary,Employed,West Bengal
+36,Female,0.0,Primary,Homemaker,Uttar Pradesh
+32,Male,18986.36,Higher Secondary,Self-Employed,Maharashtra
+38,Female,16967.82,Graduate,Student,Rajasthan
+28,Female,32497.83,Graduate,Employed,Karnataka
+28,Female,9425.18,Secondary,Employed,Gujarat
+33,Male,36371.25,Graduate,Self-Employed,Delhi
+33,Male,4970.05,Graduate,Employed,Maharashtra
+37,Female,16295.13,Higher Secondary,Employed,Uttar Pradesh
+18,Female,5297.15,Higher Secondary,Employed,Maharashtra
+40,Male,26837.25,Higher Secondary,Employed,Andhra Pradesh
+31,Female,21389.24,Graduate,Self-Employed,Maharashtra
+36,Female,8906.3,Secondary,Homemaker,Maharashtra
+32,Male,33723.88,Secondary,Employed,Delhi
+57,Female,61389.68,Graduate,Employed,West Bengal
+22,Female,0.0,Higher Secondary,Student,Andhra Pradesh
+46,Female,30231.58,Secondary,Employed,Maharashtra
+30,Male,11317.64,Primary,Retired,West Bengal
+42,Male,29985.63,Primary,Employed,Rajasthan
+29,Male,19027.28,Graduate,Self-Employed,Kerala
+18,Female,17206.22,Postgraduate,Employed,Tamil Nadu
+34,Male,5984.0,Secondary,Homemaker,Delhi
+30,Female,4747.15,Primary,Self-Employed,Karnataka
+21,Female,0.0,Higher Secondary,Homemaker,Odisha
+58,Female,44853.02,Primary,Employed,Andhra Pradesh
+28,Male,12727.92,Graduate,Self-Employed,Kerala
+18,Male,0.0,Postgraduate,Student,Telangana
+60,Other,49303.95,Secondary,Self-Employed,Karnataka
+28,Female,0.0,Graduate,Student,Uttar Pradesh
+53,Male,18927.43,Primary,Self-Employed,Delhi
+41,Female,42043.21,No Formal Education,Employed,Gujarat
+50,Female,14353.22,Graduate,Student,Kerala
+55,Female,0.0,Secondary,Student,Kerala
+18,Male,770.38,Secondary,Employed,Gujarat
+29,Male,16803.64,Higher Secondary,Student,Karnataka
+48,Female,41487.11,Higher Secondary,Employed,Gujarat
+31,Female,0.0,Graduate,Unemployed,Uttar Pradesh
+29,Male,27671.77,Secondary,Employed,Uttar Pradesh
+34,Female,2271.14,Primary,Employed,Gujarat
+69,Female,10001.44,Secondary,Student,Delhi
+25,Male,4927.62,Higher Secondary,Employed,Maharashtra
+18,Female,0.0,Primary,Homemaker,Kerala
+35,Male,26806.56,Postgraduate,Student,Punjab
+47,Male,23204.05,Postgraduate,Homemaker,West Bengal
+50,Male,33679.83,Primary,Employed,Kerala
+50,Female,5035.82,Secondary,Student,Karnataka
+18,Male,8229.61,Primary,Employed,Andhra Pradesh
+18,Male,13917.2,Graduate,Employed,Telangana
+48,Female,13548.28,Secondary,Self-Employed,Andhra Pradesh
+63,Female,0.0,Primary,Unemployed,Karnataka
+45,Male,1576.3,Secondary,Unemployed,Kerala
+36,Male,22654.78,Higher Secondary,Employed,West Bengal
+33,Male,23270.81,Postgraduate,Employed,Kerala
+22,Male,0.0,Secondary,Student,Uttar Pradesh
+25,Female,4792.79,Secondary,Employed,Maharashtra
+42,Female,8821.55,Secondary,Employed,Gujarat
+32,Female,18108.37,Secondary,Employed,Kerala
+31,Male,7688.67,Secondary,Student,Andhra Pradesh
+31,Male,17648.19,Primary,Self-Employed,Kerala
+18,Female,20390.33,Higher Secondary,Employed,Andhra Pradesh
+60,Female,51542.2,Higher Secondary,Employed,West Bengal
+44,Female,23132.02,Postgraduate,Student,Delhi
+41,Female,38145.96,Postgraduate,Retired,Punjab
+54,Female,788.41,Secondary,Student,Punjab
+43,Female,32216.01,Secondary,Employed,Uttar Pradesh
+38,Male,20176.08,Postgraduate,Retired,Maharashtra
+37,Female,20640.66,Primary,Employed,Maharashtra
+20,Male,1542.02,Higher Secondary,Homemaker,Telangana
+21,Male,9692.51,Postgraduate,Student,Punjab
+18,Male,4012.98,No Formal Education,Employed,Gujarat
+53,Male,38700.84,Secondary,Employed,Tamil Nadu
+24,Female,9003.65,Higher Secondary,Employed,Delhi
+20,Female,4836.0,Higher Secondary,Employed,Karnataka
+30,Female,14539.49,Postgraduate,Employed,Odisha
+18,Male,14664.96,Graduate,Self-Employed,Rajasthan
+54,Male,21547.36,Secondary,Student,Andhra Pradesh
+46,Male,37188.12,Graduate,Employed,Telangana
+46,Female,39263.91,Primary,Employed,Karnataka
+22,Female,0.0,Primary,Employed,Uttar Pradesh
+50,Female,29455.49,Secondary,Employed,Andhra Pradesh
+44,Female,12087.08,Graduate,Homemaker,Telangana
+38,Female,43071.85,Graduate,Self-Employed,Delhi
+27,Female,0.0,Graduate,Unemployed,Rajasthan
+49,Male,11988.6,Secondary,Retired,Tamil Nadu
+55,Male,48991.98,Primary,Employed,Tamil Nadu
+31,Female,25990.52,Higher Secondary,Employed,Assam
+26,Female,11805.93,Secondary,Employed,Kerala
+44,Female,14174.26,Higher Secondary,Student,Kerala
+31,Female,2659.49,Higher Secondary,Self-Employed,Kerala
+47,Male,54855.64,Postgraduate,Self-Employed,Telangana
+38,Female,2241.89,Higher Secondary,Employed,West Bengal
+56,Male,70624.09,Postgraduate,Employed,Tamil Nadu
+23,Male,4026.0,Graduate,Employed,Tamil Nadu
+43,Female,13934.19,Graduate,Homemaker,Andhra Pradesh
+45,Female,22031.61,Secondary,Employed,Telangana
+28,Female,0.0,Primary,Self-Employed,Karnataka
+60,Male,45057.73,Primary,Employed,Gujarat
+37,Male,24724.61,Primary,Employed,Maharashtra
+62,Female,53775.8,Secondary,Employed,Delhi
+18,Male,850.47,Graduate,Homemaker,Rajasthan
+40,Male,41987.1,Postgraduate,Employed,Rajasthan
+39,Female,26120.07,Primary,Employed,Tamil Nadu
+38,Female,25020.28,Graduate,Self-Employed,Rajasthan
+33,Female,3552.3,Graduate,Homemaker,Gujarat
+18,Female,13180.01,Graduate,Employed,West Bengal
+54,Female,35700.51,Primary,Employed,Telangana
+47,Female,52334.74,Graduate,Employed,Uttar Pradesh
+22,Female,0.0,Higher Secondary,Employed,Tamil Nadu
+49,Male,45266.66,Graduate,Employed,Odisha
+55,Male,0.0,Secondary,Student,Telangana
+42,Female,26309.31,Graduate,Employed,Punjab
+44,Male,14311.95,Primary,Employed,Rajasthan
+48,Female,11934.95,Higher Secondary,Unemployed,Maharashtra
+49,Female,951.41,Primary,Student,Kerala
+44,Female,9031.09,Secondary,Unemployed,Assam
+40,Male,22115.69,Secondary,Self-Employed,Maharashtra
+18,Female,14190.72,Secondary,Student,Tamil Nadu
+20,Male,1682.29,Secondary,Unemployed,Uttar Pradesh
+18,Female,214.32,Graduate,Employed,Gujarat
+37,Female,26460.3,Secondary,Employed,Delhi
+43,Female,36577.38,Graduate,Self-Employed,Tamil Nadu
+18,Female,14714.11,Graduate,Employed,Gujarat
+43,Female,17314.85,Primary,Self-Employed,Odisha
+29,Female,11571.97,Higher Secondary,Student,Karnataka
+50,Male,10726.93,Graduate,Student,Maharashtra
+36,Male,18392.2,Graduate,Employed,Kerala
+33,Male,21283.12,Postgraduate,Employed,Maharashtra
+50,Male,38299.12,Secondary,Employed,Telangana
+39,Male,23821.67,Higher Secondary,Employed,Andhra Pradesh
+55,Female,57800.66,Higher Secondary,Employed,Gujarat
+47,Male,42075.2,Higher Secondary,Employed,Telangana
+56,Female,52690.88,Secondary,Employed,Gujarat
+51,Male,33238.26,Secondary,Self-Employed,Gujarat
+47,Male,43194.7,Graduate,Employed,Delhi
+71,Female,58249.14,Secondary,Employed,Gujarat
+22,Female,0.0,Higher Secondary,Retired,Tamil Nadu
+58,Male,0.0,Secondary,Student,Maharashtra
+24,Female,18526.35,Secondary,Employed,West Bengal
+41,Female,23630.34,Secondary,Retired,Kerala
+36,Female,23474.86,Higher Secondary,Employed,Karnataka
+51,Female,37783.25,No Formal Education,Employed,Delhi
+18,Female,9948.53,Primary,Student,Kerala
+46,Female,7757.72,Higher Secondary,Student,Odisha
+49,Male,0.0,Primary,Unemployed,Andhra Pradesh
+52,Female,53852.08,Graduate,Self-Employed,Delhi
+65,Female,17319.56,Higher Secondary,Unemployed,Punjab
+39,Male,23239.99,Higher Secondary,Employed,Maharashtra
+34,Male,26314.42,Primary,Employed,Maharashtra
+58,Female,24581.78,Higher Secondary,Student,Punjab
+21,Male,0.0,Graduate,Self-Employed,Odisha
+36,Male,18707.57,Graduate,Employed,Gujarat
+18,Male,6810.42,Graduate,Employed,Tamil Nadu
+18,Female,11769.35,Higher Secondary,Employed,Andhra Pradesh
+25,Female,0.0,Secondary,Self-Employed,Telangana
+54,Female,31876.64,Primary,Employed,Maharashtra
+41,Male,14308.48,Primary,Employed,Andhra Pradesh
+34,Female,21588.24,Higher Secondary,Employed,Uttar Pradesh
+18,Female,5192.07,Secondary,Retired,West Bengal
+43,Male,30025.72,Secondary,Employed,Tamil Nadu
+23,Female,20955.11,No Formal Education,Employed,Rajasthan
+40,Male,16682.4,Secondary,Employed,Uttar Pradesh
+40,Female,1114.59,Secondary,Unemployed,Maharashtra
+18,Female,7586.4,Secondary,Employed,Uttar Pradesh
+18,Male,15384.81,Graduate,Unemployed,Maharashtra
+38,Male,27806.09,Primary,Self-Employed,Delhi
+40,Male,42091.61,Secondary,Employed,West Bengal
+46,Male,48516.94,Postgraduate,Self-Employed,Telangana
+38,Male,0.0,Higher Secondary,Student,Rajasthan
+19,Male,4112.41,Higher Secondary,Unemployed,Delhi
+30,Male,9134.16,Postgraduate,Student,Assam
+66,Male,61301.81,Graduate,Self-Employed,Tamil Nadu
+41,Female,28969.86,No Formal Education,Employed,Gujarat
+38,Male,47493.84,Higher Secondary,Employed,Andhra Pradesh
+42,Male,30615.31,Primary,Employed,Maharashtra
+56,Female,44709.33,Graduate,Employed,Odisha
+55,Female,38181.89,Primary,Employed,Maharashtra
+34,Other,7055.17,Graduate,Self-Employed,Uttar Pradesh
+52,Female,0.0,Primary,Unemployed,Telangana
+69,Female,42720.63,Postgraduate,Student,Telangana
+19,Male,17505.1,Secondary,Employed,Andhra Pradesh
+42,Female,42393.6,Secondary,Employed,Gujarat
+46,Female,21300.78,Graduate,Unemployed,West Bengal
+29,Male,9006.3,Secondary,Unemployed,Assam
+39,Male,37789.36,Graduate,Employed,Delhi
+21,Male,23082.34,Secondary,Employed,Tamil Nadu
+31,Female,5989.78,Secondary,Employed,Gujarat
+55,Male,28187.78,Graduate,Retired,Rajasthan
+58,Female,26038.6,Graduate,Student,Uttar Pradesh
+23,Female,8629.92,Higher Secondary,Employed,Delhi
+23,Male,0.0,Higher Secondary,Homemaker,Uttar Pradesh
+23,Male,6346.1,Higher Secondary,Employed,Tamil Nadu
+39,Female,6811.94,Graduate,Unemployed,Rajasthan
+36,Female,19689.53,No Formal Education,Employed,Assam
+24,Male,11345.02,Secondary,Student,West Bengal
+37,Female,38310.21,Higher Secondary,Employed,Delhi
+43,Female,46927.72,Postgraduate,Employed,Maharashtra
+53,Female,14261.18,Secondary,Homemaker,Tamil Nadu
+26,Male,14294.4,Secondary,Employed,Maharashtra
+24,Female,1330.39,Primary,Student,Tamil Nadu
+18,Male,11256.09,Graduate,Unemployed,Uttar Pradesh
+55,Male,61346.01,Graduate,Employed,Gujarat
+37,Female,1118.59,Postgraduate,Student,Tamil Nadu
+35,Male,17612.89,Graduate,Student,West Bengal
+46,Male,0.0,Primary,Student,Telangana
+20,Female,0.0,Primary,Self-Employed,Maharashtra
+30,Female,2127.94,Secondary,Unemployed,Maharashtra
+44,Male,48223.37,Graduate,Employed,Kerala
+41,Male,19338.23,Secondary,Employed,Uttar Pradesh
+30,Male,16420.2,Primary,Employed,Tamil Nadu
+37,Male,0.0,No Formal Education,Homemaker,Assam
+22,Female,9470.55,Primary,Employed,Gujarat
+19,Male,5518.04,Secondary,Employed,Kerala
+33,Male,22524.04,Postgraduate,Employed,Andhra Pradesh
+25,Male,23842.92,Higher Secondary,Employed,Telangana
+55,Female,36196.74,Secondary,Self-Employed,Gujarat
+21,Female,7077.61,Graduate,Employed,Karnataka
+49,Male,37849.89,Higher Secondary,Employed,Rajasthan
+54,Female,22068.06,Primary,Unemployed,Odisha
+18,Male,31561.68,Primary,Employed,Uttar Pradesh
+45,Male,27178.44,Secondary,Retired,Kerala
+54,Female,30857.81,Secondary,Retired,Maharashtra
+18,Male,1833.61,Graduate,Self-Employed,Tamil Nadu
+31,Male,22031.74,Secondary,Student,Karnataka
+25,Male,8620.21,Graduate,Employed,Andhra Pradesh
+39,Female,16342.95,Higher Secondary,Employed,Uttar Pradesh
+18,Male,970.97,Primary,Employed,Gujarat
+51,Female,38335.55,Graduate,Employed,Maharashtra
+27,Female,0.0,Higher Secondary,Student,Andhra Pradesh
+51,Female,34710.72,Primary,Employed,Delhi
+21,Female,4326.07,Graduate,Employed,Kerala
+42,Male,39767.95,Postgraduate,Employed,Maharashtra
+18,Male,8946.26,Higher Secondary,Retired,West Bengal
+18,Male,13194.38,Postgraduate,Homemaker,Karnataka
+49,Female,49734.04,Postgraduate,Employed,Gujarat
+26,Female,0.0,Graduate,Unemployed,Kerala
+29,Female,0.0,Secondary,Unemployed,Punjab
+19,Female,2477.94,Postgraduate,Self-Employed,Rajasthan
+50,Male,25553.11,Postgraduate,Student,Assam
+34,Male,17084.76,Graduate,Homemaker,Maharashtra
+35,Male,6514.42,Secondary,Employed,West Bengal
+30,Male,28093.17,Postgraduate,Employed,Maharashtra
+68,Male,51691.58,Graduate,Employed,Karnataka
+18,Male,9196.43,Primary,Employed,Uttar Pradesh
+46,Male,5594.3,Primary,Unemployed,Kerala
+66,Female,9806.02,Primary,Homemaker,Uttar Pradesh
+62,Female,34337.87,Postgraduate,Homemaker,Punjab
+18,Female,20219.56,Postgraduate,Employed,Kerala
+52,Female,28312.53,Postgraduate,Student,Telangana
+29,Male,3767.17,Primary,Homemaker,Telangana
+35,Female,5257.96,Higher Secondary,Unemployed,Gujarat
+18,Female,2291.04,Secondary,Self-Employed,Uttar Pradesh
+46,Male,39351.37,Secondary,Self-Employed,Karnataka
+31,Male,18619.38,Higher Secondary,Employed,Telangana
+35,Male,31499.3,Postgraduate,Employed,Kerala
+49,Male,21872.71,Primary,Employed,Gujarat
